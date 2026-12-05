@@ -1,570 +1,635 @@
 {
-  "generated_at": "2026-11-29T23:00:24.483491+00:00",
+  "generated_at": "2026-12-05T04:07:42.671595+00:00",
   "scan_file": "scan_result.json",
   "shortlist": [
     {
-      "game_key": "26DEC05TOLBUFF",
-      "event_ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF",
-      "kalshi_ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
-      "sport": "cfb",
-      "bet_type": "spread",
-      "label": "Toledo Rockets -7.5 vs Buffalo Bulls (KXNCAAFSPREAD-26DEC05TOLBUFF)",
-      "yes_side": "Toledo Rockets -7.5",
-      "commence_time": "2026-12-05T17:00:00Z",
-      "n_books": 18,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.487,
-      "model_prob": 0.353,
-      "kalshi_yes_cents": 51.0,
-      "kalshi_no_cents": 50.0,
-      "model_vs_market_pts": -13.4,
-      "market_vs_kalshi_pts": -2.3,
-      "model_vs_kalshi_yes_pts": -15.7,
-      "model_vs_kalshi_no_pts": 14.7,
-      "signal": 11.2,
-      "picks": [
-        [
-          "NO",
-          "model",
-          14.7
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.4881,
-      "sharp_vs_retail_pts": 0.3,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC04NDSUUNM",
-      "event_ticker": "KXNCAAFGAME-26DEC04NDSUUNM",
-      "kalshi_ticker": "KXNCAAFGAME-26DEC04NDSUUNM-UNM",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "New Mexico Lobos to beat North Dakota State Bison (KXNCAAFGAME-26DEC04NDSUUNM)",
-      "yes_side": "New Mexico Lobos",
-      "commence_time": "2026-12-05T02:00:00Z",
-      "n_books": 17,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.701,
-      "model_prob": 0.596,
-      "kalshi_yes_cents": 71.0,
-      "kalshi_no_cents": 31.0,
-      "model_vs_market_pts": -10.5,
-      "market_vs_kalshi_pts": -0.9,
-      "model_vs_kalshi_yes_pts": -11.4,
-      "model_vs_kalshi_no_pts": 9.4,
-      "signal": 10.5,
-      "picks": [
-        [
-          "NO",
-          "model",
-          9.4
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.7057,
-      "sharp_vs_retail_pts": 0.4,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC04SDSUBSU",
-      "event_ticker": "KXNCAAFGAME-26DEC04SDSUBSU",
-      "kalshi_ticker": "KXNCAAFGAME-26DEC04SDSUBSU-BSU",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Boise State Broncos to beat San Diego State Aztecs (KXNCAAFGAME-26DEC04SDSUBSU)",
-      "yes_side": "Boise State Broncos",
-      "commence_time": "2026-12-05T01:00:00Z",
-      "n_books": 20,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.847,
-      "model_prob": 0.684,
-      "kalshi_yes_cents": 87.0,
-      "kalshi_no_cents": 14.0,
-      "model_vs_market_pts": -16.3,
-      "market_vs_kalshi_pts": -2.3,
-      "model_vs_kalshi_yes_pts": -18.6,
-      "model_vs_kalshi_no_pts": 17.6,
-      "signal": 9.4,
-      "picks": [
-        [
-          "NO",
-          "model",
-          17.6
-        ]
-      ],
-      "flags": [
-        "model outlier (-16 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": 0.8475,
-      "sharp_vs_retail_pts": 0.2,
-      "line_move": "spread -15.5 \u2192 -16.5 (toward the favorite)"
-    },
-    {
-      "game_key": "26DEC04JVSTLIB",
-      "event_ticker": "KXNCAAFTOTAL-26DEC04JVSTLIB",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC04JVSTLIB-52",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 51.5 (KXNCAAFTOTAL-26DEC04JVSTLIB)",
-      "yes_side": "Over 51.5",
-      "commence_time": "2026-12-05T00:00:00Z",
-      "n_books": 2,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.516,
-      "model_prob": 0.608,
-      "kalshi_yes_cents": 54.0,
-      "kalshi_no_cents": 52.0,
-      "model_vs_market_pts": 9.2,
-      "market_vs_kalshi_pts": -2.4,
-      "model_vs_kalshi_yes_pts": 6.8,
-      "model_vs_kalshi_no_pts": -12.8,
-      "signal": 9.2,
-      "picks": [
-        [
-          "YES",
-          "model",
-          6.8
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC05TEXUGA",
-      "event_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA-45",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 44.5 (KXNCAAFTOTAL-26DEC05TEXUGA)",
-      "yes_side": "Over 44.5",
-      "commence_time": "2026-12-05T21:00:00Z",
-      "n_books": 19,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.502,
-      "model_prob": 0.577,
-      "kalshi_yes_cents": 49.0,
-      "kalshi_no_cents": 52.0,
-      "model_vs_market_pts": 7.4,
-      "market_vs_kalshi_pts": 1.2,
-      "model_vs_kalshi_yes_pts": 8.7,
-      "model_vs_kalshi_no_pts": -9.7,
-      "signal": 7.4,
-      "picks": [
-        [
-          "YES",
-          "model",
-          8.7
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.5,
-      "sharp_vs_retail_pts": -0.1,
-      "line_move": "spread -7.5 \u2192 -9.5 (toward the favorite)"
-    },
-    {
-      "game_key": "26DEC04LTGASO",
-      "event_ticker": "KXNCAAFGAME-26DEC04LTGASO",
-      "kalshi_ticker": "KXNCAAFGAME-26DEC04LTGASO-LT",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Louisiana Tech Bulldogs to beat Georgia Southern Eagles (KXNCAAFGAME-26DEC04LTGASO)",
-      "yes_side": "Louisiana Tech Bulldogs",
-      "commence_time": "2026-12-05T00:00:00Z",
-      "n_books": 21,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.408,
-      "model_prob": 0.476,
-      "kalshi_yes_cents": 40.0,
-      "kalshi_no_cents": 61.0,
-      "model_vs_market_pts": 6.8,
-      "market_vs_kalshi_pts": 0.8,
-      "model_vs_kalshi_yes_pts": 7.6,
-      "model_vs_kalshi_no_pts": -8.6,
-      "signal": 6.8,
-      "picks": [
-        [
-          "YES",
-          "model",
-          7.6
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.4027,
-      "sharp_vs_retail_pts": -0.5,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC06DETATL",
-      "event_ticker": "KXNFLGAME-26DEC06DETATL",
-      "kalshi_ticker": "KXNFLGAME-26DEC06DETATL-DET",
-      "sport": "nfl",
-      "bet_type": "moneyline",
-      "label": "Detroit Lions to beat Atlanta Falcons (KXNFLGAME-26DEC06DETATL)",
-      "yes_side": "Detroit Lions",
-      "commence_time": "2026-12-06T18:00:00Z",
-      "n_books": 17,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.653,
-      "model_prob": 0.707,
-      "kalshi_yes_cents": 69.0,
-      "kalshi_no_cents": 33.0,
-      "model_vs_market_pts": 5.4,
-      "market_vs_kalshi_pts": -3.7,
-      "model_vs_kalshi_yes_pts": 1.7,
-      "model_vs_kalshi_no_pts": -3.7,
-      "signal": 5.4,
-      "picks": [],
-      "flags": [],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": null
-    }
-  ],
-  "all_ranked": [
-    {
-      "game_key": "26DEC05TOLBUFF",
-      "event_ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF",
-      "kalshi_ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
-      "sport": "cfb",
-      "bet_type": "spread",
-      "label": "Toledo Rockets -7.5 vs Buffalo Bulls (KXNCAAFSPREAD-26DEC05TOLBUFF)",
-      "yes_side": "Toledo Rockets -7.5",
-      "commence_time": "2026-12-05T17:00:00Z",
-      "n_books": 18,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.487,
-      "model_prob": 0.353,
-      "kalshi_yes_cents": 51.0,
-      "kalshi_no_cents": 50.0,
-      "model_vs_market_pts": -13.4,
-      "market_vs_kalshi_pts": -2.3,
-      "model_vs_kalshi_yes_pts": -15.7,
-      "model_vs_kalshi_no_pts": 14.7,
-      "signal": 11.2,
-      "picks": [
-        [
-          "NO",
-          "model",
-          14.7
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.4881,
-      "sharp_vs_retail_pts": 0.3,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC04NDSUUNM",
-      "event_ticker": "KXNCAAFGAME-26DEC04NDSUUNM",
-      "kalshi_ticker": "KXNCAAFGAME-26DEC04NDSUUNM-UNM",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "New Mexico Lobos to beat North Dakota State Bison (KXNCAAFGAME-26DEC04NDSUUNM)",
-      "yes_side": "New Mexico Lobos",
-      "commence_time": "2026-12-05T02:00:00Z",
-      "n_books": 17,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.701,
-      "model_prob": 0.596,
-      "kalshi_yes_cents": 71.0,
-      "kalshi_no_cents": 31.0,
-      "model_vs_market_pts": -10.5,
-      "market_vs_kalshi_pts": -0.9,
-      "model_vs_kalshi_yes_pts": -11.4,
-      "model_vs_kalshi_no_pts": 9.4,
-      "signal": 10.5,
-      "picks": [
-        [
-          "NO",
-          "model",
-          9.4
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.7057,
-      "sharp_vs_retail_pts": 0.4,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC04SDSUBSU",
-      "event_ticker": "KXNCAAFGAME-26DEC04SDSUBSU",
-      "kalshi_ticker": "KXNCAAFGAME-26DEC04SDSUBSU-BSU",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Boise State Broncos to beat San Diego State Aztecs (KXNCAAFGAME-26DEC04SDSUBSU)",
-      "yes_side": "Boise State Broncos",
-      "commence_time": "2026-12-05T01:00:00Z",
-      "n_books": 20,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.847,
-      "model_prob": 0.684,
-      "kalshi_yes_cents": 87.0,
-      "kalshi_no_cents": 14.0,
-      "model_vs_market_pts": -16.3,
-      "market_vs_kalshi_pts": -2.3,
-      "model_vs_kalshi_yes_pts": -18.6,
-      "model_vs_kalshi_no_pts": 17.6,
-      "signal": 9.4,
-      "picks": [
-        [
-          "NO",
-          "model",
-          17.6
-        ]
-      ],
-      "flags": [
-        "model outlier (-16 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": 0.8475,
-      "sharp_vs_retail_pts": 0.2,
-      "line_move": "spread -15.5 \u2192 -16.5 (toward the favorite)"
-    },
-    {
-      "game_key": "26DEC04JVSTLIB",
-      "event_ticker": "KXNCAAFTOTAL-26DEC04JVSTLIB",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC04JVSTLIB-52",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 51.5 (KXNCAAFTOTAL-26DEC04JVSTLIB)",
-      "yes_side": "Over 51.5",
-      "commence_time": "2026-12-05T00:00:00Z",
-      "n_books": 2,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.516,
-      "model_prob": 0.608,
-      "kalshi_yes_cents": 54.0,
-      "kalshi_no_cents": 52.0,
-      "model_vs_market_pts": 9.2,
-      "market_vs_kalshi_pts": -2.4,
-      "model_vs_kalshi_yes_pts": 6.8,
-      "model_vs_kalshi_no_pts": -12.8,
-      "signal": 9.2,
-      "picks": [
-        [
-          "YES",
-          "model",
-          6.8
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC05TEXUGA",
-      "event_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA-45",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 44.5 (KXNCAAFTOTAL-26DEC05TEXUGA)",
-      "yes_side": "Over 44.5",
-      "commence_time": "2026-12-05T21:00:00Z",
-      "n_books": 19,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.502,
-      "model_prob": 0.577,
-      "kalshi_yes_cents": 49.0,
-      "kalshi_no_cents": 52.0,
-      "model_vs_market_pts": 7.4,
-      "market_vs_kalshi_pts": 1.2,
-      "model_vs_kalshi_yes_pts": 8.7,
-      "model_vs_kalshi_no_pts": -9.7,
-      "signal": 7.4,
-      "picks": [
-        [
-          "YES",
-          "model",
-          8.7
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.5,
-      "sharp_vs_retail_pts": -0.1,
-      "line_move": "spread -7.5 \u2192 -9.5 (toward the favorite)"
-    },
-    {
-      "game_key": "26DEC04LTGASO",
-      "event_ticker": "KXNCAAFGAME-26DEC04LTGASO",
-      "kalshi_ticker": "KXNCAAFGAME-26DEC04LTGASO-LT",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Louisiana Tech Bulldogs to beat Georgia Southern Eagles (KXNCAAFGAME-26DEC04LTGASO)",
-      "yes_side": "Louisiana Tech Bulldogs",
-      "commence_time": "2026-12-05T00:00:00Z",
-      "n_books": 21,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.408,
-      "model_prob": 0.476,
-      "kalshi_yes_cents": 40.0,
-      "kalshi_no_cents": 61.0,
-      "model_vs_market_pts": 6.8,
-      "market_vs_kalshi_pts": 0.8,
-      "model_vs_kalshi_yes_pts": 7.6,
-      "model_vs_kalshi_no_pts": -8.6,
-      "signal": 6.8,
-      "picks": [
-        [
-          "YES",
-          "model",
-          7.6
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.4027,
-      "sharp_vs_retail_pts": -0.5,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC06DETATL",
-      "event_ticker": "KXNFLGAME-26DEC06DETATL",
-      "kalshi_ticker": "KXNFLGAME-26DEC06DETATL-DET",
-      "sport": "nfl",
-      "bet_type": "moneyline",
-      "label": "Detroit Lions to beat Atlanta Falcons (KXNFLGAME-26DEC06DETATL)",
-      "yes_side": "Detroit Lions",
-      "commence_time": "2026-12-06T18:00:00Z",
-      "n_books": 17,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.653,
-      "model_prob": 0.707,
-      "kalshi_yes_cents": 69.0,
-      "kalshi_no_cents": 33.0,
-      "model_vs_market_pts": 5.4,
-      "market_vs_kalshi_pts": -3.7,
-      "model_vs_kalshi_yes_pts": 1.7,
-      "model_vs_kalshi_no_pts": -3.7,
-      "signal": 5.4,
-      "picks": [],
-      "flags": [],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": null
-    },
-    {
       "game_key": "26DEC04UTAHTTU",
-      "event_ticker": "KXNCAAFGAME-26DEC04UTAHTTU",
-      "kalshi_ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+      "event_ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU",
+      "kalshi_ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-60",
       "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Utah Utes to beat Texas Tech Red Raiders (KXNCAAFGAME-26DEC04UTAHTTU)",
-      "yes_side": "Utah Utes",
-      "commence_time": "2026-12-05T01:00:00Z",
-      "n_books": 20,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.566,
-      "model_prob": 0.291,
-      "kalshi_yes_cents": 58.0,
-      "kalshi_no_cents": 43.0,
-      "model_vs_market_pts": -27.5,
-      "market_vs_kalshi_pts": -1.4,
-      "model_vs_kalshi_yes_pts": -28.9,
-      "model_vs_kalshi_no_pts": 27.9,
-      "signal": 2.7,
-      "picks": [
-        [
-          "NO",
-          "model",
-          27.9
-        ]
-      ],
-      "flags": [
-        "model outlier (-28 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": 0.5711,
-      "sharp_vs_retail_pts": 0.6,
-      "line_move": "total 59.5 \u2192 61.5 (up 2)"
-    },
-    {
-      "game_key": "26DEC05WAKEMIA",
-      "event_ticker": "KXNCAAFSPREAD-26DEC05WAKEMIA",
-      "kalshi_ticker": "KXNCAAFSPREAD-26DEC05WAKEMIA-MIA3",
-      "sport": "cfb",
-      "bet_type": "spread",
-      "label": "Miami Hurricanes -2.5 vs Wake Forest Demon Deacons (KXNCAAFSPREAD-26DEC05WAKEMIA)",
-      "yes_side": "Miami Hurricanes -2.5",
-      "commence_time": "2026-12-05T17:00:00Z",
+      "bet_type": "total",
+      "label": "Over 59.5 (KXNCAAFTOTAL-26DEC04UTAHTTU)",
+      "yes_side": "Over 59.5",
+      "commence_time": "2026-12-05T01:16:00Z",
       "n_books": 1,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.517,
-      "model_prob": 0.868,
-      "kalshi_yes_cents": 57.0,
-      "kalshi_no_cents": 44.0,
-      "model_vs_market_pts": 35.0,
-      "market_vs_kalshi_pts": -5.3,
-      "model_vs_kalshi_yes_pts": 29.8,
-      "model_vs_kalshi_no_pts": -30.8,
-      "signal": 2.6,
+      "market_prob": 0.493,
+      "model_prob": 0.229,
+      "kalshi_yes_cents": 93.0,
+      "kalshi_no_cents": 8.0,
+      "model_vs_market_pts": -26.4,
+      "market_vs_kalshi_pts": -43.7,
+      "model_vs_kalshi_yes_pts": -70.2,
+      "model_vs_kalshi_no_pts": 69.2,
+      "signal": 21.9,
       "picks": [
         [
           "NO",
           "market",
-          4.3
+          42.7
+        ],
+        [
+          "NO",
+          "model",
+          69.2
+        ]
+      ],
+      "flags": [
+        "model total outlier (-26 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread -3 \u2192 +9.5 (toward the underdog); total 59.5 \u2192 68.5 (up 9)"
+    },
+    {
+      "game_key": "26DEC04SDSUBSU",
+      "event_ticker": "KXNCAAFSPREAD-26DEC04SDSUBSU",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC04SDSUBSU-BSU17",
+      "sport": "cfb",
+      "bet_type": "spread",
+      "label": "Boise State Broncos -16.5 vs San Diego State Aztecs (KXNCAAFSPREAD-26DEC04SDSUBSU)",
+      "yes_side": "Boise State Broncos -16.5",
+      "commence_time": "2026-12-05T01:09:55Z",
+      "n_books": 1,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.514,
+      "model_prob": 0.301,
+      "kalshi_yes_cents": 78.0,
+      "kalshi_no_cents": 23.0,
+      "model_vs_market_pts": -21.2,
+      "market_vs_kalshi_pts": -26.6,
+      "model_vs_kalshi_yes_pts": -47.9,
+      "model_vs_kalshi_no_pts": 46.9,
+      "signal": 13.3,
+      "picks": [
+        [
+          "NO",
+          "market",
+          25.6
+        ],
+        [
+          "NO",
+          "model",
+          46.9
+        ]
+      ],
+      "flags": [
+        "model outlier (-21 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread -15.5 \u2192 -17.5 (toward the favorite); total 58 \u2192 38.5 (down 19.5)"
+    },
+    {
+      "game_key": "26DEC04NDSUUNM",
+      "event_ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM7",
+      "sport": "cfb",
+      "bet_type": "spread",
+      "label": "New Mexico Lobos -6.5 vs North Dakota State Bison (KXNCAAFSPREAD-26DEC04NDSUUNM)",
+      "yes_side": "New Mexico Lobos -6.5",
+      "commence_time": "2026-12-05T02:15:00Z",
+      "n_books": 1,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.495,
+      "model_prob": 0.44,
+      "kalshi_yes_cents": 25.0,
+      "kalshi_no_cents": 76.0,
+      "model_vs_market_pts": -5.6,
+      "market_vs_kalshi_pts": 24.6,
+      "model_vs_kalshi_yes_pts": 19.0,
+      "model_vs_kalshi_no_pts": -20.0,
+      "signal": 12.8,
+      "picks": [
+        [
+          "YES",
+          "market",
+          24.6
         ],
         [
           "YES",
           "model",
-          29.8
+          19.0
         ]
       ],
-      "flags": [
-        "model outlier (+35 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": null,
+      "flags": [],
+      "sharp_prob": 0.4955,
       "sharp_vs_retail_pts": null,
-      "line_move": "total 56.5 \u2192 58.5 (up 2)"
+      "line_move": "spread -7 \u2192 -1.5 (toward the underdog); total 40.5 \u2192 43 (up 2.5)"
     },
     {
-      "game_key": "26DEC12NAVYARMY",
-      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
-      "kalshi_ticker": "KXNCAAFGAME-26DEC12NAVYARMY-NAVY",
+      "game_key": "26DEC05TOLBUFF",
+      "event_ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Navy Midshipmen to beat Army Black Knights (KXNCAAFGAME-26DEC12NAVYARMY)",
-      "yes_side": "Navy Midshipmen",
-      "commence_time": "2026-12-12T20:00:00Z",
-      "n_books": 9,
+      "bet_type": "spread",
+      "label": "Toledo Rockets -7.5 vs Buffalo Bulls (KXNCAAFSPREAD-26DEC05TOLBUFF)",
+      "yes_side": "Toledo Rockets -7.5",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "n_books": 17,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.492,
-      "model_prob": 0.517,
-      "kalshi_yes_cents": 49.0,
-      "kalshi_no_cents": 52.0,
-      "model_vs_market_pts": 2.5,
-      "market_vs_kalshi_pts": 0.2,
-      "model_vs_kalshi_yes_pts": 2.7,
-      "model_vs_kalshi_no_pts": -3.7,
-      "signal": 2.5,
+      "market_prob": 0.499,
+      "model_prob": 0.353,
+      "kalshi_yes_cents": 51.0,
+      "kalshi_no_cents": 50.0,
+      "model_vs_market_pts": -14.6,
+      "market_vs_kalshi_pts": -1.1,
+      "model_vs_kalshi_yes_pts": -15.7,
+      "model_vs_kalshi_no_pts": 14.7,
+      "signal": 10.4,
+      "picks": [
+        [
+          "NO",
+          "model",
+          14.7
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.5,
+      "sharp_vs_retail_pts": -0.2,
+      "line_move": null
+    },
+    {
+      "game_key": "26DEC05TEXUGA",
+      "event_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA",
+      "kalshi_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA-44",
+      "sport": "cfb",
+      "bet_type": "total",
+      "label": "Over 43.5 (KXNCAAFTOTAL-26DEC05TEXUGA)",
+      "yes_side": "Over 43.5",
+      "commence_time": "2026-12-05T21:00:00Z",
+      "n_books": 16,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.498,
+      "model_prob": 0.601,
+      "kalshi_yes_cents": 51.0,
+      "kalshi_no_cents": 50.0,
+      "model_vs_market_pts": 10.3,
+      "market_vs_kalshi_pts": -1.2,
+      "model_vs_kalshi_yes_pts": 9.1,
+      "model_vs_kalshi_no_pts": -10.1,
+      "signal": 10.3,
       "picks": [
         [
           "YES",
           "model",
-          2.7
+          9.1
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.4989,
+      "sharp_vs_retail_pts": 0.0,
+      "line_move": "total 44.5 \u2192 43.5 (down 1)"
+    },
+    {
+      "game_key": "26DEC06PHIARI",
+      "event_ticker": "KXNFLTOTAL-26DEC06PHIARI",
+      "kalshi_ticker": "KXNFLTOTAL-26DEC06PHIARI-39",
+      "sport": "nfl",
+      "bet_type": "total",
+      "label": "Over 38.5 (KXNFLTOTAL-26DEC06PHIARI)",
+      "yes_side": "Over 38.5",
+      "commence_time": "2026-12-06T21:05:00Z",
+      "n_books": 5,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.492,
+      "model_prob": 0.742,
+      "kalshi_yes_cents": 49.0,
+      "kalshi_no_cents": 52.0,
+      "model_vs_market_pts": 25.0,
+      "market_vs_kalshi_pts": 0.2,
+      "model_vs_kalshi_yes_pts": 25.2,
+      "model_vs_kalshi_no_pts": -26.2,
+      "signal": 4.2,
+      "picks": [
+        [
+          "YES",
+          "model",
+          25.2
+        ]
+      ],
+      "flags": [
+        "model total outlier (+25 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": null
+    },
+    {
+      "game_key": "26DEC05WAKEMIA",
+      "event_ticker": "KXNCAAFSPREAD-26DEC05WAKEMIA",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC05WAKEMIA-MIA4",
+      "sport": "cfb",
+      "bet_type": "spread",
+      "label": "Miami Hurricanes -3.5 vs Wake Forest Demon Deacons (KXNCAAFSPREAD-26DEC05WAKEMIA)",
+      "yes_side": "Miami Hurricanes -3.5",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "n_books": 3,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.485,
+      "model_prob": 0.854,
+      "kalshi_yes_cents": 46.0,
+      "kalshi_no_cents": 55.0,
+      "model_vs_market_pts": 36.9,
+      "market_vs_kalshi_pts": 2.5,
+      "model_vs_kalshi_yes_pts": 39.4,
+      "model_vs_kalshi_no_pts": -40.4,
+      "signal": 3.5,
+      "picks": [
+        [
+          "YES",
+          "market",
+          2.5
+        ],
+        [
+          "YES",
+          "model",
+          39.4
+        ]
+      ],
+      "flags": [
+        "model outlier (+37 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "total 56.5 \u2192 57.5 (up 1)"
+    },
+    {
+      "game_key": "26DEC12NAVYARMY",
+      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
+      "kalshi_ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY",
+      "sport": "cfb",
+      "bet_type": "moneyline",
+      "label": "Army Black Knights to beat Navy Midshipmen (KXNCAAFGAME-26DEC12NAVYARMY)",
+      "yes_side": "Army Black Knights",
+      "commence_time": "2026-12-12T20:00:00Z",
+      "n_books": 9,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.517,
+      "model_prob": 0.483,
+      "kalshi_yes_cents": 55.0,
+      "kalshi_no_cents": 46.0,
+      "model_vs_market_pts": -3.4,
+      "market_vs_kalshi_pts": -3.3,
+      "model_vs_kalshi_yes_pts": -6.7,
+      "model_vs_kalshi_no_pts": 5.7,
+      "signal": 3.4,
+      "picks": [
+        [
+          "NO",
+          "market",
+          2.3
+        ],
+        [
+          "NO",
+          "model",
+          5.7
         ]
       ],
       "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
+      "line_move": "total 40.5 \u2192 39.5 (down 1)"
+    }
+  ],
+  "all_ranked": [
+    {
+      "game_key": "26DEC04UTAHTTU",
+      "event_ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU",
+      "kalshi_ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-60",
+      "sport": "cfb",
+      "bet_type": "total",
+      "label": "Over 59.5 (KXNCAAFTOTAL-26DEC04UTAHTTU)",
+      "yes_side": "Over 59.5",
+      "commence_time": "2026-12-05T01:16:00Z",
+      "n_books": 1,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.493,
+      "model_prob": 0.229,
+      "kalshi_yes_cents": 93.0,
+      "kalshi_no_cents": 8.0,
+      "model_vs_market_pts": -26.4,
+      "market_vs_kalshi_pts": -43.7,
+      "model_vs_kalshi_yes_pts": -70.2,
+      "model_vs_kalshi_no_pts": 69.2,
+      "signal": 21.9,
+      "picks": [
+        [
+          "NO",
+          "market",
+          42.7
+        ],
+        [
+          "NO",
+          "model",
+          69.2
+        ]
+      ],
+      "flags": [
+        "model total outlier (-26 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread -3 \u2192 +9.5 (toward the underdog); total 59.5 \u2192 68.5 (up 9)"
+    },
+    {
+      "game_key": "26DEC04SDSUBSU",
+      "event_ticker": "KXNCAAFSPREAD-26DEC04SDSUBSU",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC04SDSUBSU-BSU17",
+      "sport": "cfb",
+      "bet_type": "spread",
+      "label": "Boise State Broncos -16.5 vs San Diego State Aztecs (KXNCAAFSPREAD-26DEC04SDSUBSU)",
+      "yes_side": "Boise State Broncos -16.5",
+      "commence_time": "2026-12-05T01:09:55Z",
+      "n_books": 1,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.514,
+      "model_prob": 0.301,
+      "kalshi_yes_cents": 78.0,
+      "kalshi_no_cents": 23.0,
+      "model_vs_market_pts": -21.2,
+      "market_vs_kalshi_pts": -26.6,
+      "model_vs_kalshi_yes_pts": -47.9,
+      "model_vs_kalshi_no_pts": 46.9,
+      "signal": 13.3,
+      "picks": [
+        [
+          "NO",
+          "market",
+          25.6
+        ],
+        [
+          "NO",
+          "model",
+          46.9
+        ]
+      ],
+      "flags": [
+        "model outlier (-21 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread -15.5 \u2192 -17.5 (toward the favorite); total 58 \u2192 38.5 (down 19.5)"
+    },
+    {
+      "game_key": "26DEC04NDSUUNM",
+      "event_ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM7",
+      "sport": "cfb",
+      "bet_type": "spread",
+      "label": "New Mexico Lobos -6.5 vs North Dakota State Bison (KXNCAAFSPREAD-26DEC04NDSUUNM)",
+      "yes_side": "New Mexico Lobos -6.5",
+      "commence_time": "2026-12-05T02:15:00Z",
+      "n_books": 1,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.495,
+      "model_prob": 0.44,
+      "kalshi_yes_cents": 25.0,
+      "kalshi_no_cents": 76.0,
+      "model_vs_market_pts": -5.6,
+      "market_vs_kalshi_pts": 24.6,
+      "model_vs_kalshi_yes_pts": 19.0,
+      "model_vs_kalshi_no_pts": -20.0,
+      "signal": 12.8,
+      "picks": [
+        [
+          "YES",
+          "market",
+          24.6
+        ],
+        [
+          "YES",
+          "model",
+          19.0
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.4955,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread -7 \u2192 -1.5 (toward the underdog); total 40.5 \u2192 43 (up 2.5)"
+    },
+    {
+      "game_key": "26DEC05TOLBUFF",
+      "event_ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
+      "sport": "cfb",
+      "bet_type": "spread",
+      "label": "Toledo Rockets -7.5 vs Buffalo Bulls (KXNCAAFSPREAD-26DEC05TOLBUFF)",
+      "yes_side": "Toledo Rockets -7.5",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "n_books": 17,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.499,
+      "model_prob": 0.353,
+      "kalshi_yes_cents": 51.0,
+      "kalshi_no_cents": 50.0,
+      "model_vs_market_pts": -14.6,
+      "market_vs_kalshi_pts": -1.1,
+      "model_vs_kalshi_yes_pts": -15.7,
+      "model_vs_kalshi_no_pts": 14.7,
+      "signal": 10.4,
+      "picks": [
+        [
+          "NO",
+          "model",
+          14.7
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.5,
+      "sharp_vs_retail_pts": -0.2,
       "line_move": null
+    },
+    {
+      "game_key": "26DEC05TEXUGA",
+      "event_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA",
+      "kalshi_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA-44",
+      "sport": "cfb",
+      "bet_type": "total",
+      "label": "Over 43.5 (KXNCAAFTOTAL-26DEC05TEXUGA)",
+      "yes_side": "Over 43.5",
+      "commence_time": "2026-12-05T21:00:00Z",
+      "n_books": 16,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.498,
+      "model_prob": 0.601,
+      "kalshi_yes_cents": 51.0,
+      "kalshi_no_cents": 50.0,
+      "model_vs_market_pts": 10.3,
+      "market_vs_kalshi_pts": -1.2,
+      "model_vs_kalshi_yes_pts": 9.1,
+      "model_vs_kalshi_no_pts": -10.1,
+      "signal": 10.3,
+      "picks": [
+        [
+          "YES",
+          "model",
+          9.1
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.4989,
+      "sharp_vs_retail_pts": 0.0,
+      "line_move": "total 44.5 \u2192 43.5 (down 1)"
+    },
+    {
+      "game_key": "26DEC06PHIARI",
+      "event_ticker": "KXNFLTOTAL-26DEC06PHIARI",
+      "kalshi_ticker": "KXNFLTOTAL-26DEC06PHIARI-39",
+      "sport": "nfl",
+      "bet_type": "total",
+      "label": "Over 38.5 (KXNFLTOTAL-26DEC06PHIARI)",
+      "yes_side": "Over 38.5",
+      "commence_time": "2026-12-06T21:05:00Z",
+      "n_books": 5,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.492,
+      "model_prob": 0.742,
+      "kalshi_yes_cents": 49.0,
+      "kalshi_no_cents": 52.0,
+      "model_vs_market_pts": 25.0,
+      "market_vs_kalshi_pts": 0.2,
+      "model_vs_kalshi_yes_pts": 25.2,
+      "model_vs_kalshi_no_pts": -26.2,
+      "signal": 4.2,
+      "picks": [
+        [
+          "YES",
+          "model",
+          25.2
+        ]
+      ],
+      "flags": [
+        "model total outlier (+25 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": null
+    },
+    {
+      "game_key": "26DEC05WAKEMIA",
+      "event_ticker": "KXNCAAFSPREAD-26DEC05WAKEMIA",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC05WAKEMIA-MIA4",
+      "sport": "cfb",
+      "bet_type": "spread",
+      "label": "Miami Hurricanes -3.5 vs Wake Forest Demon Deacons (KXNCAAFSPREAD-26DEC05WAKEMIA)",
+      "yes_side": "Miami Hurricanes -3.5",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "n_books": 3,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.485,
+      "model_prob": 0.854,
+      "kalshi_yes_cents": 46.0,
+      "kalshi_no_cents": 55.0,
+      "model_vs_market_pts": 36.9,
+      "market_vs_kalshi_pts": 2.5,
+      "model_vs_kalshi_yes_pts": 39.4,
+      "model_vs_kalshi_no_pts": -40.4,
+      "signal": 3.5,
+      "picks": [
+        [
+          "YES",
+          "market",
+          2.5
+        ],
+        [
+          "YES",
+          "model",
+          39.4
+        ]
+      ],
+      "flags": [
+        "model outlier (+37 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "total 56.5 \u2192 57.5 (up 1)"
+    },
+    {
+      "game_key": "26DEC12NAVYARMY",
+      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
+      "kalshi_ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY",
+      "sport": "cfb",
+      "bet_type": "moneyline",
+      "label": "Army Black Knights to beat Navy Midshipmen (KXNCAAFGAME-26DEC12NAVYARMY)",
+      "yes_side": "Army Black Knights",
+      "commence_time": "2026-12-12T20:00:00Z",
+      "n_books": 9,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.517,
+      "model_prob": 0.483,
+      "kalshi_yes_cents": 55.0,
+      "kalshi_no_cents": 46.0,
+      "model_vs_market_pts": -3.4,
+      "market_vs_kalshi_pts": -3.3,
+      "model_vs_kalshi_yes_pts": -6.7,
+      "model_vs_kalshi_no_pts": 5.7,
+      "signal": 3.4,
+      "picks": [
+        [
+          "NO",
+          "market",
+          2.3
+        ],
+        [
+          "NO",
+          "model",
+          5.7
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "total 40.5 \u2192 39.5 (down 1)"
+    },
+    {
+      "game_key": "26DEC06DETATL",
+      "event_ticker": "KXNFLGAME-26DEC06DETATL",
+      "kalshi_ticker": "KXNFLGAME-26DEC06DETATL-DET",
+      "sport": "nfl",
+      "bet_type": "moneyline",
+      "label": "Detroit Lions to beat Atlanta Falcons (KXNFLGAME-26DEC06DETATL)",
+      "yes_side": "Detroit Lions",
+      "commence_time": "2026-12-06T18:00:00Z",
+      "n_books": 27,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.732,
+      "model_prob": 0.707,
+      "kalshi_yes_cents": 75.0,
+      "kalshi_no_cents": 26.0,
+      "model_vs_market_pts": -2.5,
+      "market_vs_kalshi_pts": -1.8,
+      "model_vs_kalshi_yes_pts": -4.3,
+      "model_vs_kalshi_no_pts": 3.3,
+      "signal": 2.5,
+      "picks": [
+        [
+          "NO",
+          "model",
+          3.3
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.7295,
+      "sharp_vs_retail_pts": -0.5,
+      "line_move": "spread +3.5 \u2192 +6.5 (toward the underdog); total 50.5 \u2192 53.5 (up 3)"
     }
   ]
 }
