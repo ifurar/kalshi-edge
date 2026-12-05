@@ -1,48 +1,6 @@
 {
-  "generated_at": "2026-12-05T04:07:43.496047+00:00",
+  "generated_at": "2026-12-05T22:36:46.404633+00:00",
   "games": {
-    "26DEC04UTAHTTU": {
-      "networks": [
-        "ABC",
-        "ERADM"
-      ],
-      "venue": "AT&T Stadium",
-      "kickoff_utc": "2026-12-05T01:00Z",
-      "espn_event_id": "401869533",
-      "away_short": "Texas Tech",
-      "home_short": "Utah"
-    },
-    "26DEC04SDSUBSU": {
-      "networks": [
-        "CBS"
-      ],
-      "venue": "Albertsons Stadium",
-      "kickoff_utc": "2026-12-05T01:00Z",
-      "espn_event_id": "401869542",
-      "away_short": "San Diego State",
-      "home_short": "Boise State"
-    },
-    "26DEC04NDSUUNM": {
-      "networks": [
-        "Fox"
-      ],
-      "venue": "University Stadium (NM)",
-      "kickoff_utc": "2026-12-05T02:00Z",
-      "espn_event_id": "401874049",
-      "away_short": "North Dakota State",
-      "home_short": "New Mexico"
-    },
-    "26DEC05WAKEMIA": {
-      "networks": [
-        "ABC",
-        "ERADM"
-      ],
-      "venue": "Bank of America Stadium",
-      "kickoff_utc": "2026-12-05T17:00Z",
-      "espn_event_id": "401858318",
-      "away_short": "Wake Forest",
-      "home_short": "Miami"
-    },
     "26DEC05TEXUGA": {
       "networks": [
         "ABC"
@@ -62,16 +20,6 @@
       "espn_event_id": "401862844",
       "away_short": "Navy",
       "home_short": "Army"
-    },
-    "26DEC05TOLBUFF": {
-      "networks": [
-        "ESPN"
-      ],
-      "venue": "Ford Field",
-      "kickoff_utc": "2026-12-05T17:00Z",
-      "espn_event_id": "401869536",
-      "away_short": "Toledo",
-      "home_short": "Buffalo"
     },
     "26DEC06PHIARI": {
       "networks": [
