@@ -1,26 +1,6 @@
 {
-  "generated_at": "2026-12-05T22:36:46.404633+00:00",
+  "generated_at": "2026-12-06T23:04:09.886472+00:00",
   "games": {
-    "26DEC05TEXUGA": {
-      "networks": [
-        "ABC"
-      ],
-      "venue": "Mercedes-Benz Stadium",
-      "kickoff_utc": "2026-12-05T21:00Z",
-      "espn_event_id": "401869545",
-      "away_short": "Texas",
-      "home_short": "Georgia"
-    },
-    "26DEC12NAVYARMY": {
-      "networks": [
-        "CBS"
-      ],
-      "venue": "MetLife Stadium",
-      "kickoff_utc": "2026-12-12T20:00Z",
-      "espn_event_id": "401862844",
-      "away_short": "Navy",
-      "home_short": "Army"
-    },
     "26DEC06PHIARI": {
       "networks": [
         "Fox"
@@ -31,15 +11,15 @@
       "away_short": "Philadelphia",
       "home_short": "Arizona"
     },
-    "26DEC06DETATL": {
+    "26DEC12NAVYARMY": {
       "networks": [
         "CBS"
       ],
-      "venue": "Mercedes-Benz Stadium",
-      "kickoff_utc": "2026-12-06T18:00Z",
-      "espn_event_id": "401873098",
-      "away_short": "Detroit",
-      "home_short": "Atlanta"
+      "venue": "MetLife Stadium",
+      "kickoff_utc": "2026-12-12T20:00Z",
+      "espn_event_id": "401862844",
+      "away_short": "Navy",
+      "home_short": "Army"
     }
   }
 }

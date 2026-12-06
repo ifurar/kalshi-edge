@@ -1,103 +1,71 @@
 {
-  "generated_at": "2026-12-05T22:36:45.802886+00:00",
+  "generated_at": "2026-12-06T23:04:09.243937+00:00",
   "scan_file": "scan_result.json",
   "shortlist": [
     {
-      "game_key": "26DEC12NAVYARMY",
-      "event_ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY-40",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 39.5 (KXNCAAFTOTAL-26DEC12NAVYARMY)",
-      "yes_side": "Over 39.5",
-      "commence_time": "2026-12-12T20:00:00Z",
-      "n_books": 3,
+      "game_key": "26DEC06PHIARI",
+      "event_ticker": "KXNFLSPREAD-26DEC06PHIARI",
+      "kalshi_ticker": "KXNFLSPREAD-26DEC06PHIARI-PHI10",
+      "sport": "nfl",
+      "bet_type": "spread",
+      "label": "Philadelphia Eagles -9.5 vs Arizona Cardinals (KXNFLSPREAD-26DEC06PHIARI)",
+      "yes_side": "Philadelphia Eagles -9.5",
+      "commence_time": "2026-12-06T21:05:28Z",
+      "n_books": 2,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.519,
-      "model_prob": 0.715,
-      "kalshi_yes_cents": 51.0,
-      "kalshi_no_cents": 60.0,
-      "model_vs_market_pts": 19.6,
-      "market_vs_kalshi_pts": 0.9,
-      "model_vs_kalshi_yes_pts": 20.5,
-      "model_vs_kalshi_no_pts": -31.5,
-      "signal": 11.9,
-      "picks": [
-        [
-          "YES",
-          "model",
-          20.5
-        ]
-      ],
-      "flags": [
-        "model total outlier (+20 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": "total 40.5 \u2192 38.5 (down 2)"
-    },
-    {
-      "game_key": "26DEC05TEXUGA",
-      "event_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA-55",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 54.5 (KXNCAAFTOTAL-26DEC05TEXUGA)",
-      "yes_side": "Over 54.5",
-      "commence_time": "2026-12-05T21:15:54Z",
-      "n_books": 1,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.507,
-      "model_prob": 0.333,
-      "kalshi_yes_cents": 35.0,
-      "kalshi_no_cents": 66.0,
-      "model_vs_market_pts": -17.4,
-      "market_vs_kalshi_pts": 15.7,
-      "model_vs_kalshi_yes_pts": -1.7,
-      "model_vs_kalshi_no_pts": 0.7,
-      "signal": 8.8,
+      "market_prob": 0.504,
+      "model_prob": 0.357,
+      "kalshi_yes_cents": 47.0,
+      "kalshi_no_cents": 54.0,
+      "model_vs_market_pts": -14.7,
+      "market_vs_kalshi_pts": 3.4,
+      "model_vs_kalshi_yes_pts": -11.3,
+      "model_vs_kalshi_no_pts": 10.3,
+      "signal": 10.4,
       "picks": [
         [
           "YES",
           "market",
-          15.7
+          3.4
+        ],
+        [
+          "NO",
+          "model",
+          10.3
         ]
       ],
-      "flags": [
-        "model total outlier (-17 pts vs market -- verify, likely model error)"
-      ],
+      "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": "spread -9.5 \u2192 -24.5 (toward the favorite); total 44.5 \u2192 50.5 (up 6)"
+      "line_move": null
     },
     {
-      "game_key": "26DEC06PHIARI",
-      "event_ticker": "KXNFLTOTAL-26DEC06PHIARI",
-      "kalshi_ticker": "KXNFLTOTAL-26DEC06PHIARI-39",
-      "sport": "nfl",
+      "game_key": "26DEC12NAVYARMY",
+      "event_ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY",
+      "kalshi_ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY-38",
+      "sport": "cfb",
       "bet_type": "total",
-      "label": "Over 38.5 (KXNFLTOTAL-26DEC06PHIARI)",
-      "yes_side": "Over 38.5",
-      "commence_time": "2026-12-06T21:05:00Z",
-      "n_books": 3,
+      "label": "Over 37.5 (KXNCAAFTOTAL-26DEC12NAVYARMY)",
+      "yes_side": "Over 37.5",
+      "commence_time": "2026-12-12T20:00:00Z",
+      "n_books": 8,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.489,
-      "model_prob": 0.742,
-      "kalshi_yes_cents": 49.0,
-      "kalshi_no_cents": 52.0,
-      "model_vs_market_pts": 25.3,
-      "market_vs_kalshi_pts": -0.1,
-      "model_vs_kalshi_yes_pts": 25.2,
-      "model_vs_kalshi_no_pts": -26.2,
-      "signal": 4.0,
+      "market_prob": 0.508,
+      "model_prob": 0.756,
+      "kalshi_yes_cents": 54.0,
+      "kalshi_no_cents": 49.0,
+      "model_vs_market_pts": 24.8,
+      "market_vs_kalshi_pts": -3.2,
+      "model_vs_kalshi_yes_pts": 21.6,
+      "model_vs_kalshi_no_pts": -24.6,
+      "signal": 4.3,
       "picks": [
         [
           "YES",
           "model",
-          25.2
+          21.6
         ]
       ],
       "flags": [
@@ -105,106 +73,74 @@
       ],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": null
+      "line_move": "total 40.5 \u2192 38 (down 2.5)"
     }
   ],
   "all_ranked": [
     {
-      "game_key": "26DEC12NAVYARMY",
-      "event_ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY-40",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 39.5 (KXNCAAFTOTAL-26DEC12NAVYARMY)",
-      "yes_side": "Over 39.5",
-      "commence_time": "2026-12-12T20:00:00Z",
-      "n_books": 3,
+      "game_key": "26DEC06PHIARI",
+      "event_ticker": "KXNFLSPREAD-26DEC06PHIARI",
+      "kalshi_ticker": "KXNFLSPREAD-26DEC06PHIARI-PHI10",
+      "sport": "nfl",
+      "bet_type": "spread",
+      "label": "Philadelphia Eagles -9.5 vs Arizona Cardinals (KXNFLSPREAD-26DEC06PHIARI)",
+      "yes_side": "Philadelphia Eagles -9.5",
+      "commence_time": "2026-12-06T21:05:28Z",
+      "n_books": 2,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.519,
-      "model_prob": 0.715,
-      "kalshi_yes_cents": 51.0,
-      "kalshi_no_cents": 60.0,
-      "model_vs_market_pts": 19.6,
-      "market_vs_kalshi_pts": 0.9,
-      "model_vs_kalshi_yes_pts": 20.5,
-      "model_vs_kalshi_no_pts": -31.5,
-      "signal": 11.9,
-      "picks": [
-        [
-          "YES",
-          "model",
-          20.5
-        ]
-      ],
-      "flags": [
-        "model total outlier (+20 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": "total 40.5 \u2192 38.5 (down 2)"
-    },
-    {
-      "game_key": "26DEC05TEXUGA",
-      "event_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC05TEXUGA-55",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 54.5 (KXNCAAFTOTAL-26DEC05TEXUGA)",
-      "yes_side": "Over 54.5",
-      "commence_time": "2026-12-05T21:15:54Z",
-      "n_books": 1,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.507,
-      "model_prob": 0.333,
-      "kalshi_yes_cents": 35.0,
-      "kalshi_no_cents": 66.0,
-      "model_vs_market_pts": -17.4,
-      "market_vs_kalshi_pts": 15.7,
-      "model_vs_kalshi_yes_pts": -1.7,
-      "model_vs_kalshi_no_pts": 0.7,
-      "signal": 8.8,
+      "market_prob": 0.504,
+      "model_prob": 0.357,
+      "kalshi_yes_cents": 47.0,
+      "kalshi_no_cents": 54.0,
+      "model_vs_market_pts": -14.7,
+      "market_vs_kalshi_pts": 3.4,
+      "model_vs_kalshi_yes_pts": -11.3,
+      "model_vs_kalshi_no_pts": 10.3,
+      "signal": 10.4,
       "picks": [
         [
           "YES",
           "market",
-          15.7
+          3.4
+        ],
+        [
+          "NO",
+          "model",
+          10.3
         ]
       ],
-      "flags": [
-        "model total outlier (-17 pts vs market -- verify, likely model error)"
-      ],
+      "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": "spread -9.5 \u2192 -24.5 (toward the favorite); total 44.5 \u2192 50.5 (up 6)"
+      "line_move": null
     },
     {
-      "game_key": "26DEC06PHIARI",
-      "event_ticker": "KXNFLTOTAL-26DEC06PHIARI",
-      "kalshi_ticker": "KXNFLTOTAL-26DEC06PHIARI-39",
-      "sport": "nfl",
+      "game_key": "26DEC12NAVYARMY",
+      "event_ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY",
+      "kalshi_ticker": "KXNCAAFTOTAL-26DEC12NAVYARMY-38",
+      "sport": "cfb",
       "bet_type": "total",
-      "label": "Over 38.5 (KXNFLTOTAL-26DEC06PHIARI)",
-      "yes_side": "Over 38.5",
-      "commence_time": "2026-12-06T21:05:00Z",
-      "n_books": 3,
+      "label": "Over 37.5 (KXNCAAFTOTAL-26DEC12NAVYARMY)",
+      "yes_side": "Over 37.5",
+      "commence_time": "2026-12-12T20:00:00Z",
+      "n_books": 8,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.489,
-      "model_prob": 0.742,
-      "kalshi_yes_cents": 49.0,
-      "kalshi_no_cents": 52.0,
-      "model_vs_market_pts": 25.3,
-      "market_vs_kalshi_pts": -0.1,
-      "model_vs_kalshi_yes_pts": 25.2,
-      "model_vs_kalshi_no_pts": -26.2,
-      "signal": 4.0,
+      "market_prob": 0.508,
+      "model_prob": 0.756,
+      "kalshi_yes_cents": 54.0,
+      "kalshi_no_cents": 49.0,
+      "model_vs_market_pts": 24.8,
+      "market_vs_kalshi_pts": -3.2,
+      "model_vs_kalshi_yes_pts": 21.6,
+      "model_vs_kalshi_no_pts": -24.6,
+      "signal": 4.3,
       "picks": [
         [
           "YES",
           "model",
-          25.2
+          21.6
         ]
       ],
       "flags": [
@@ -212,40 +148,7 @@
       ],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC06DETATL",
-      "event_ticker": "KXNFLGAME-26DEC06DETATL",
-      "kalshi_ticker": "KXNFLGAME-26DEC06DETATL-DET",
-      "sport": "nfl",
-      "bet_type": "moneyline",
-      "label": "Detroit Lions to beat Atlanta Falcons (KXNFLGAME-26DEC06DETATL)",
-      "yes_side": "Detroit Lions",
-      "commence_time": "2026-12-06T18:00:00Z",
-      "n_books": 27,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.731,
-      "model_prob": 0.707,
-      "kalshi_yes_cents": 75.0,
-      "kalshi_no_cents": 26.0,
-      "model_vs_market_pts": -2.4,
-      "market_vs_kalshi_pts": -1.9,
-      "model_vs_kalshi_yes_pts": -4.3,
-      "model_vs_kalshi_no_pts": 3.3,
-      "signal": 2.4,
-      "picks": [
-        [
-          "NO",
-          "model",
-          3.3
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.7301,
-      "sharp_vs_retail_pts": -0.2,
-      "line_move": null
+      "line_move": "total 40.5 \u2192 38 (down 2.5)"
     }
   ]
 }
