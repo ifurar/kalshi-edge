@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-20T20:29:52.750798+00:00",
+  "generated_at": "2026-12-21T00:09:48.412466+00:00",
   "games": {
+    "26DEC20DENLV": {
+      "networks": [
+        "CBS"
+      ],
+      "venue": "Allegiant Stadium",
+      "kickoff_utc": "2026-12-20T21:25Z",
+      "espn_event_id": "401873137",
+      "away_short": "Denver",
+      "home_short": "Las Vegas"
+    },
     "26DEC29ECUSCAR": {
       "networks": [
         "ESPN"
@@ -20,16 +30,6 @@
       "espn_event_id": "401874408",
       "away_short": "Western Michigan",
       "home_short": "Texas State"
-    },
-    "26DEC23LIBUNM": {
-      "networks": [
-        "ESPN"
-      ],
-      "venue": "Ford Center At The Star",
-      "kickoff_utc": "2026-12-24T02:00Z",
-      "espn_event_id": "401874414",
-      "away_short": "Liberty",
-      "home_short": "New Mexico"
     },
     "27JAN01IOWAND": {
       "networks": [
@@ -82,25 +82,25 @@
       "away_short": "Miami",
       "home_short": "Utah"
     },
-    "26DEC31USCMISS": {
+    "26DEC23LIBUNM": {
       "networks": [
         "ESPN"
       ],
-      "venue": "Allegiant Stadium",
-      "kickoff_utc": "2026-12-31T20:45Z",
-      "espn_event_id": "401874430",
-      "away_short": "USC",
-      "home_short": "Ole Miss"
+      "venue": "Ford Center At The Star",
+      "kickoff_utc": "2026-12-24T02:00Z",
+      "espn_event_id": "401874414",
+      "away_short": "Liberty",
+      "home_short": "New Mexico"
     },
-    "26DEC26MINNUCF": {
+    "26DEC22TOLGASO": {
       "networks": [
-        "ABC"
+        "ESPN"
       ],
-      "venue": "Mountain America Stadium",
-      "kickoff_utc": "2026-12-27T00:30Z",
-      "espn_event_id": "401874422",
-      "away_short": "Minnesota",
-      "home_short": "UCF"
+      "venue": "Acrisure Bounce House",
+      "kickoff_utc": "2026-12-22T22:00Z",
+      "espn_event_id": "401874410",
+      "away_short": "Toledo",
+      "home_short": "Georgia Southern"
     },
     "26DEC26JMUPITT": {
       "networks": [
@@ -112,35 +112,15 @@
       "away_short": "James Madison",
       "home_short": "Pittsburgh"
     },
-    "26DEC31BAYMIZZ": {
+    "26DEC24SDSUUNLV": {
       "networks": [
         "ESPN"
       ],
-      "venue": "Reliant Stadium",
-      "kickoff_utc": "2027-01-01T00:30Z",
-      "espn_event_id": "401874431",
-      "away_short": "Baylor",
-      "home_short": "Missouri"
-    },
-    "26DEC29HOUORE": {
-      "networks": [
-        "ESPN"
-      ],
-      "venue": "Alamodome",
-      "kickoff_utc": "2026-12-30T02:00Z",
-      "espn_event_id": "401874426",
-      "away_short": "Houston",
-      "home_short": "Oregon"
-    },
-    "26DEC22TOLGASO": {
-      "networks": [
-        "ESPN"
-      ],
-      "venue": "Acrisure Bounce House",
-      "kickoff_utc": "2026-12-22T22:00Z",
-      "espn_event_id": "401874410",
-      "away_short": "Toledo",
-      "home_short": "Georgia Southern"
+      "venue": "Clarence T.C. Ching Athletics Complex",
+      "kickoff_utc": "2026-12-25T00:00Z",
+      "espn_event_id": "401874416",
+      "away_short": "San Diego State",
+      "home_short": "UNLV"
     },
     "26DEC30LOUAUB": {
       "networks": [
@@ -172,45 +152,15 @@
       "away_short": "Memphis",
       "home_short": "Louisiana Tech"
     },
-    "26DEC24SDSUUNLV": {
+    "26DEC31USCMISS": {
       "networks": [
         "ESPN"
       ],
-      "venue": "Clarence T.C. Ching Athletics Complex",
-      "kickoff_utc": "2026-12-25T00:00Z",
-      "espn_event_id": "401874416",
-      "away_short": "San Diego State",
-      "home_short": "UNLV"
-    },
-    "26DEC21APPMTU": {
-      "networks": [
-        "ESPN"
-      ],
-      "venue": "Brooks Stadium (SC)",
-      "kickoff_utc": "2026-12-21T16:00Z",
-      "espn_event_id": "401874407",
-      "away_short": "App State",
-      "home_short": "Middle Tennessee"
-    },
-    "26DEC23UTSAAFA": {
-      "networks": [
-        "ESPN"
-      ],
-      "venue": "Amon G. Carter Stadium",
-      "kickoff_utc": "2026-12-23T22:30Z",
-      "espn_event_id": "401874413",
-      "away_short": "UTSA",
-      "home_short": "Air Force"
-    },
-    "26DEC26MRSHCMU": {
-      "networks": [
-        "ESPN"
-      ],
-      "venue": "Hancock Whitney Stadium",
-      "kickoff_utc": "2026-12-26T22:30Z",
-      "espn_event_id": "401874420",
-      "away_short": "Marshall",
-      "home_short": "Central Michigan"
+      "venue": "Allegiant Stadium",
+      "kickoff_utc": "2026-12-31T20:45Z",
+      "espn_event_id": "401874430",
+      "away_short": "USC",
+      "home_short": "Ole Miss"
     },
     "26DEC22ASUWASH": {
       "networks": [
@@ -222,6 +172,46 @@
       "away_short": "Arizona State",
       "home_short": "Washington"
     },
+    "26DEC23UTSAAFA": {
+      "networks": [
+        "ESPN"
+      ],
+      "venue": "Amon G. Carter Stadium",
+      "kickoff_utc": "2026-12-23T22:30Z",
+      "espn_event_id": "401874413",
+      "away_short": "UTSA",
+      "home_short": "Air Force"
+    },
+    "26DEC31BAYMIZZ": {
+      "networks": [
+        "ESPN"
+      ],
+      "venue": "Reliant Stadium",
+      "kickoff_utc": "2027-01-01T00:30Z",
+      "espn_event_id": "401874431",
+      "away_short": "Baylor",
+      "home_short": "Missouri"
+    },
+    "26DEC21APPMTU": {
+      "networks": [
+        "ESPN"
+      ],
+      "venue": "Brooks Stadium (SC)",
+      "kickoff_utc": "2026-12-21T16:00Z",
+      "espn_event_id": "401874407",
+      "away_short": "App State",
+      "home_short": "Middle Tennessee"
+    },
+    "26DEC29HOUORE": {
+      "networks": [
+        "ESPN"
+      ],
+      "venue": "Alamodome",
+      "kickoff_utc": "2026-12-30T02:00Z",
+      "espn_event_id": "401874426",
+      "away_short": "Houston",
+      "home_short": "Oregon"
+    },
     "26DEC28ARMYVT": {
       "networks": [
         "ESPN"
@@ -232,6 +222,16 @@
       "away_short": "Army",
       "home_short": "Virginia Tech"
     },
+    "26DEC26MINNUCF": {
+      "networks": [
+        "ABC"
+      ],
+      "venue": "Mountain America Stadium",
+      "kickoff_utc": "2026-12-27T00:30Z",
+      "espn_event_id": "401874422",
+      "away_short": "Minnesota",
+      "home_short": "UCF"
+    },
     "26DEC30PSUUK": {
       "networks": [
         "ESPN"
@@ -241,6 +241,16 @@
       "espn_event_id": "401874428",
       "away_short": "Penn State",
       "home_short": "Kentucky"
+    },
+    "26DEC26MRSHCMU": {
+      "networks": [
+        "ESPN"
+      ],
+      "venue": "Hancock Whitney Stadium",
+      "kickoff_utc": "2026-12-26T22:30Z",
+      "espn_event_id": "401874420",
+      "away_short": "Marshall",
+      "home_short": "Central Michigan"
     },
     "26DEC31FLANEB": {
       "networks": [
@@ -281,16 +291,6 @@
       "espn_event_id": "401915453",
       "away_short": "Duke",
       "home_short": "Arizona"
-    },
-    "26DEC20DENLV": {
-      "networks": [
-        "CBS"
-      ],
-      "venue": "Allegiant Stadium",
-      "kickoff_utc": "2026-12-20T21:25Z",
-      "espn_event_id": "401873137",
-      "away_short": "Denver",
-      "home_short": "Las Vegas"
     }
   }
 }
