@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-26T02:52:15.908847+00:00",
+  "generated_at": "2026-12-26T19:59:05.571388+00:00",
   "scan_file": "scan_result.json",
   "shortlist": [
+    {
+      "game_key": "26DEC26UVANW",
+      "event_ticker": "KXNCAAFSPREAD-26DEC26UVANW",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC26UVANW-NW7",
+      "sport": "cfb",
+      "bet_type": "spread",
+      "label": "Northwestern Wildcats -6.5 vs Virginia Cavaliers (KXNCAAFSPREAD-26DEC26UVANW)",
+      "yes_side": "Northwestern Wildcats -6.5",
+      "commence_time": "2026-12-26T17:06:04Z",
+      "n_books": 1,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.461,
+      "model_prob": 0.331,
+      "kalshi_yes_cents": 6.0,
+      "kalshi_no_cents": 95.0,
+      "model_vs_market_pts": -13.0,
+      "market_vs_kalshi_pts": 40.1,
+      "model_vs_kalshi_yes_pts": 27.1,
+      "model_vs_kalshi_no_pts": -28.1,
+      "signal": 20.6,
+      "picks": [
+        [
+          "YES",
+          "market",
+          40.1
+        ],
+        [
+          "YES",
+          "model",
+          27.1
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.461,
+      "sharp_vs_retail_pts": null,
+      "line_move": "total 43.5 \u2192 40.5 (down 3)"
+    },
     {
       "game_key": "27JAN01BYUUGA",
       "event_ticker": "KXNCAAFTOTAL-27JAN01BYUUGA",
@@ -16,18 +54,18 @@
       "model_coverage": "full",
       "market_prob": 0.504,
       "model_prob": 0.385,
-      "kalshi_yes_cents": 52.0,
-      "kalshi_no_cents": 49.0,
+      "kalshi_yes_cents": 53.0,
+      "kalshi_no_cents": 48.0,
       "model_vs_market_pts": -12.0,
-      "market_vs_kalshi_pts": -1.6,
-      "model_vs_kalshi_yes_pts": -13.6,
-      "model_vs_kalshi_no_pts": 12.5,
+      "market_vs_kalshi_pts": -2.6,
+      "model_vs_kalshi_yes_pts": -14.6,
+      "model_vs_kalshi_no_pts": 13.5,
       "signal": 12.0,
       "picks": [
         [
           "NO",
           "model",
-          12.5
+          13.5
         ]
       ],
       "flags": [],
@@ -38,72 +76,34 @@
     {
       "game_key": "27JAN01IOWAND",
       "event_ticker": "KXNCAAFSPREAD-27JAN01IOWAND",
-      "kalshi_ticker": "KXNCAAFSPREAD-27JAN01IOWAND-ND10",
+      "kalshi_ticker": "KXNCAAFSPREAD-27JAN01IOWAND-ND11",
       "sport": "cfb",
       "bet_type": "spread",
-      "label": "Notre Dame Fighting Irish -9.5 vs Iowa Hawkeyes (KXNCAAFSPREAD-27JAN01IOWAND)",
-      "yes_side": "Notre Dame Fighting Irish -9.5",
+      "label": "Notre Dame Fighting Irish -10.5 vs Iowa Hawkeyes (KXNCAAFSPREAD-27JAN01IOWAND)",
+      "yes_side": "Notre Dame Fighting Irish -10.5",
       "commence_time": "2027-01-01T17:00:00Z",
-      "n_books": 7,
+      "n_books": 1,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.511,
-      "model_prob": 0.631,
-      "kalshi_yes_cents": 52.0,
-      "kalshi_no_cents": 49.0,
-      "model_vs_market_pts": 12.0,
-      "market_vs_kalshi_pts": -0.9,
-      "model_vs_kalshi_yes_pts": 11.1,
-      "model_vs_kalshi_no_pts": -12.1,
-      "signal": 12.0,
+      "market_prob": 0.486,
+      "model_prob": 0.608,
+      "kalshi_yes_cents": 47.0,
+      "kalshi_no_cents": 54.0,
+      "model_vs_market_pts": 12.1,
+      "market_vs_kalshi_pts": 1.6,
+      "model_vs_kalshi_yes_pts": 13.8,
+      "model_vs_kalshi_no_pts": -14.8,
+      "signal": 11.9,
       "picks": [
         [
           "YES",
           "model",
-          11.1
+          13.8
         ]
       ],
       "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC30LOUAUB",
-      "event_ticker": "KXNCAAFGAME-26DEC30LOUAUB",
-      "kalshi_ticker": "KXNCAAFGAME-26DEC30LOUAUB-LOU",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Louisville Cardinals to beat Auburn Tigers (KXNCAAFGAME-26DEC30LOUAUB)",
-      "yes_side": "Louisville Cardinals",
-      "commence_time": "2026-12-30T16:30:00Z",
-      "n_books": 20,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.296,
-      "model_prob": 0.428,
-      "kalshi_yes_cents": 27.0,
-      "kalshi_no_cents": 74.0,
-      "model_vs_market_pts": 13.2,
-      "market_vs_kalshi_pts": 2.6,
-      "model_vs_kalshi_yes_pts": 15.8,
-      "model_vs_kalshi_no_pts": -16.8,
-      "signal": 11.3,
-      "picks": [
-        [
-          "YES",
-          "market",
-          2.6
-        ],
-        [
-          "YES",
-          "model",
-          15.8
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.2927,
-      "sharp_vs_retail_pts": -0.2,
       "line_move": null
     },
     {
@@ -115,28 +115,66 @@
       "label": "UCF Knights -3.5 vs Minnesota Golden Gophers (KXNCAAFSPREAD-26DEC26MINNUCF)",
       "yes_side": "UCF Knights -3.5",
       "commence_time": "2026-12-27T00:30:00Z",
-      "n_books": 17,
+      "n_books": 9,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.498,
+      "market_prob": 0.496,
       "model_prob": 0.367,
-      "kalshi_yes_cents": 51.0,
-      "kalshi_no_cents": 50.0,
-      "model_vs_market_pts": -13.1,
-      "market_vs_kalshi_pts": -1.2,
-      "model_vs_kalshi_yes_pts": -14.3,
-      "model_vs_kalshi_no_pts": 13.3,
-      "signal": 11.3,
+      "kalshi_yes_cents": 49.0,
+      "kalshi_no_cents": 52.0,
+      "model_vs_market_pts": -12.9,
+      "market_vs_kalshi_pts": 0.6,
+      "model_vs_kalshi_yes_pts": -12.3,
+      "model_vs_kalshi_no_pts": 11.3,
+      "signal": 11.5,
       "picks": [
         [
           "NO",
           "model",
-          13.3
+          11.3
         ]
       ],
       "flags": [],
-      "sharp_prob": 0.5044,
-      "sharp_vs_retail_pts": 1.1,
+      "sharp_prob": 0.5092,
+      "sharp_vs_retail_pts": 2.5,
+      "line_move": null
+    },
+    {
+      "game_key": "26DEC30LOUAUB",
+      "event_ticker": "KXNCAAFGAME-26DEC30LOUAUB",
+      "kalshi_ticker": "KXNCAAFGAME-26DEC30LOUAUB-LOU",
+      "sport": "cfb",
+      "bet_type": "moneyline",
+      "label": "Louisville Cardinals to beat Auburn Tigers (KXNCAAFGAME-26DEC30LOUAUB)",
+      "yes_side": "Louisville Cardinals",
+      "commence_time": "2026-12-30T16:30:00Z",
+      "n_books": 17,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.294,
+      "model_prob": 0.428,
+      "kalshi_yes_cents": 27.0,
+      "kalshi_no_cents": 74.0,
+      "model_vs_market_pts": 13.4,
+      "market_vs_kalshi_pts": 2.4,
+      "model_vs_kalshi_yes_pts": 15.8,
+      "model_vs_kalshi_no_pts": -16.8,
+      "signal": 11.2,
+      "picks": [
+        [
+          "YES",
+          "market",
+          2.4
+        ],
+        [
+          "YES",
+          "model",
+          15.8
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.2941,
+      "sharp_vs_retail_pts": 0.2,
       "line_move": null
     },
     {
@@ -170,40 +208,7 @@
       "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": "spread -11.5 \u2192 -14.5 (toward the favorite); total 45.5 \u2192 47 (up 1.5)"
-    },
-    {
-      "game_key": "26DEC26UVANW",
-      "event_ticker": "KXNCAAFSPREAD-26DEC26UVANW",
-      "kalshi_ticker": "KXNCAAFSPREAD-26DEC26UVANW-NW3",
-      "sport": "cfb",
-      "bet_type": "spread",
-      "label": "Northwestern Wildcats -2.5 vs Virginia Cavaliers (KXNCAAFSPREAD-26DEC26UVANW)",
-      "yes_side": "Northwestern Wildcats -2.5",
-      "commence_time": "2026-12-26T17:00:00Z",
-      "n_books": 14,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.516,
-      "model_prob": 0.423,
-      "kalshi_yes_cents": 53.0,
-      "kalshi_no_cents": 48.0,
-      "model_vs_market_pts": -9.3,
-      "market_vs_kalshi_pts": -1.4,
-      "model_vs_kalshi_yes_pts": -10.7,
-      "model_vs_kalshi_no_pts": 9.7,
-      "signal": 9.3,
-      "picks": [
-        [
-          "NO",
-          "model",
-          9.7
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.5122,
-      "sharp_vs_retail_pts": -0.8,
-      "line_move": "spread -1.5 \u2192 -2.5 (toward the favorite)"
+      "line_move": "spread -11.5 \u2192 -15.25 (toward the favorite); total 45.5 \u2192 47 (up 1.5)"
     },
     {
       "game_key": "27JAN02MEMLT",
@@ -214,15 +219,15 @@
       "label": "Memphis Tigers to beat Louisiana Tech Bulldogs (KXNCAAFGAME-27JAN02MEMLT)",
       "yes_side": "Memphis Tigers",
       "commence_time": "2027-01-02T20:30:00Z",
-      "n_books": 16,
+      "n_books": 17,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.737,
+      "market_prob": 0.736,
       "model_prob": 0.646,
       "kalshi_yes_cents": 77.0,
       "kalshi_no_cents": 25.0,
       "model_vs_market_pts": -9.0,
-      "market_vs_kalshi_pts": -3.3,
+      "market_vs_kalshi_pts": -3.4,
       "model_vs_kalshi_yes_pts": -12.4,
       "model_vs_kalshi_no_pts": 10.4,
       "signal": 9.0,
@@ -234,44 +239,9 @@
         ]
       ],
       "flags": [],
-      "sharp_prob": 0.7347,
-      "sharp_vs_retail_pts": -0.3,
+      "sharp_prob": 0.7356,
+      "sharp_vs_retail_pts": -0.2,
       "line_move": "spread +3 \u2192 +8.5 (toward the underdog); total 59.5 \u2192 55.5 (down 4)"
-    },
-    {
-      "game_key": "26DEC31USCMISS",
-      "event_ticker": "KXNCAAFTOTAL-26DEC31USCMISS",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC31USCMISS-62",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 61.5 (KXNCAAFTOTAL-26DEC31USCMISS)",
-      "yes_side": "Over 61.5",
-      "commence_time": "2026-12-31T20:45:00Z",
-      "n_books": 4,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.504,
-      "model_prob": 0.331,
-      "kalshi_yes_cents": 54.0,
-      "kalshi_no_cents": 50.0,
-      "model_vs_market_pts": -17.3,
-      "market_vs_kalshi_pts": -3.6,
-      "model_vs_kalshi_yes_pts": -20.9,
-      "model_vs_kalshi_no_pts": 16.9,
-      "signal": 8.8,
-      "picks": [
-        [
-          "NO",
-          "model",
-          16.9
-        ]
-      ],
-      "flags": [
-        "model total outlier (-17 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": 0.5108,
-      "sharp_vs_retail_pts": 1.4,
-      "line_move": "spread +0.5 \u2192 +1.5 (toward the underdog); total 60.5 \u2192 62 (up 1.5)"
     },
     {
       "game_key": "26DEC30PSUUK",
@@ -282,18 +252,18 @@
       "label": "Over 44.5 (KXNCAAFTOTAL-26DEC30PSUUK)",
       "yes_side": "Over 44.5",
       "commence_time": "2026-12-30T20:00:00Z",
-      "n_books": 4,
+      "n_books": 6,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.514,
+      "market_prob": 0.513,
       "model_prob": 0.428,
-      "kalshi_yes_cents": 54.0,
+      "kalshi_yes_cents": 53.0,
       "kalshi_no_cents": 50.0,
-      "model_vs_market_pts": -8.6,
-      "market_vs_kalshi_pts": -2.6,
-      "model_vs_kalshi_yes_pts": -11.2,
+      "model_vs_market_pts": -8.5,
+      "market_vs_kalshi_pts": -1.7,
+      "model_vs_kalshi_yes_pts": -10.2,
       "model_vs_kalshi_no_pts": 7.2,
-      "signal": 8.6,
+      "signal": 8.5,
       "picks": [
         [
           "NO",
@@ -305,46 +275,6 @@
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
       "line_move": "total 46.5 \u2192 45 (down 1.5)"
-    },
-    {
-      "game_key": "26DEC29HOUORE",
-      "event_ticker": "KXNCAAFTOTAL-26DEC29HOUORE",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC29HOUORE-57",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 56.5 (KXNCAAFTOTAL-26DEC29HOUORE)",
-      "yes_side": "Over 56.5",
-      "commence_time": "2026-12-30T02:00:00Z",
-      "n_books": 3,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.503,
-      "model_prob": 0.326,
-      "kalshi_yes_cents": 54.0,
-      "kalshi_no_cents": 47.0,
-      "model_vs_market_pts": -17.6,
-      "market_vs_kalshi_pts": -3.7,
-      "model_vs_kalshi_yes_pts": -21.4,
-      "model_vs_kalshi_no_pts": 20.4,
-      "signal": 8.6,
-      "picks": [
-        [
-          "NO",
-          "market",
-          2.7
-        ],
-        [
-          "NO",
-          "model",
-          20.4
-        ]
-      ],
-      "flags": [
-        "model total outlier (-18 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": "spread -4 \u2192 -3 (toward the underdog); total 55.5 \u2192 57.5 (up 2)"
     },
     {
       "game_key": "26DEC30MIAUTAH",
@@ -360,18 +290,18 @@
       "model_coverage": "full",
       "market_prob": 0.497,
       "model_prob": 0.68,
-      "kalshi_yes_cents": 51.0,
-      "kalshi_no_cents": 50.0,
+      "kalshi_yes_cents": 48.0,
+      "kalshi_no_cents": 53.0,
       "model_vs_market_pts": 18.2,
-      "market_vs_kalshi_pts": -1.3,
-      "model_vs_kalshi_yes_pts": 17.0,
-      "model_vs_kalshi_no_pts": -18.0,
+      "market_vs_kalshi_pts": 1.7,
+      "model_vs_kalshi_yes_pts": 20.0,
+      "model_vs_kalshi_no_pts": -21.0,
       "signal": 8.3,
       "picks": [
         [
           "YES",
           "model",
-          17.0
+          20.0
         ]
       ],
       "flags": [
@@ -393,30 +323,141 @@
       "n_books": 13,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.498,
+      "market_prob": 0.497,
       "model_prob": 0.579,
-      "kalshi_yes_cents": 49.0,
-      "kalshi_no_cents": 52.0,
-      "model_vs_market_pts": 8.1,
-      "market_vs_kalshi_pts": 0.8,
-      "model_vs_kalshi_yes_pts": 8.9,
-      "model_vs_kalshi_no_pts": -9.9,
-      "signal": 8.1,
+      "kalshi_yes_cents": 52.0,
+      "kalshi_no_cents": 49.0,
+      "model_vs_market_pts": 8.2,
+      "market_vs_kalshi_pts": -2.3,
+      "model_vs_kalshi_yes_pts": 5.9,
+      "model_vs_kalshi_no_pts": -6.9,
+      "signal": 8.2,
       "picks": [
         [
           "YES",
           "model",
-          8.9
+          5.9
         ]
       ],
       "flags": [],
       "sharp_prob": 0.5,
       "sharp_vs_retail_pts": 0.4,
-      "line_move": "spread -4.5 \u2192 -5.5 (toward the favorite)"
+      "line_move": "spread -4.5 \u2192 -6.5 (toward the favorite)"
+    },
+    {
+      "game_key": "26DEC31USCMISS",
+      "event_ticker": "KXNCAAFTOTAL-26DEC31USCMISS",
+      "kalshi_ticker": "KXNCAAFTOTAL-26DEC31USCMISS-63",
+      "sport": "cfb",
+      "bet_type": "total",
+      "label": "Over 62.5 (KXNCAAFTOTAL-26DEC31USCMISS)",
+      "yes_side": "Over 62.5",
+      "commence_time": "2026-12-31T20:45:00Z",
+      "n_books": 1,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.496,
+      "model_prob": 0.308,
+      "kalshi_yes_cents": 59.0,
+      "kalshi_no_cents": 43.0,
+      "model_vs_market_pts": -18.7,
+      "market_vs_kalshi_pts": -9.4,
+      "model_vs_kalshi_yes_pts": -28.1,
+      "model_vs_kalshi_no_pts": 26.2,
+      "signal": 8.0,
+      "picks": [
+        [
+          "NO",
+          "market",
+          7.4
+        ],
+        [
+          "NO",
+          "model",
+          26.2
+        ]
+      ],
+      "flags": [
+        "model total outlier (-19 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread +0.5 \u2192 +1.5 (toward the underdog); total 60.5 \u2192 63.5 (up 3)"
+    },
+    {
+      "game_key": "26DEC26MRSHCMU",
+      "event_ticker": "KXNCAAFGAME-26DEC26MRSHCMU",
+      "kalshi_ticker": "KXNCAAFGAME-26DEC26MRSHCMU-MRSH",
+      "sport": "cfb",
+      "bet_type": "moneyline",
+      "label": "Marshall Thundering Herd to beat Central Michigan Chippewas (KXNCAAFGAME-26DEC26MRSHCMU)",
+      "yes_side": "Marshall Thundering Herd",
+      "commence_time": "2026-12-26T22:30:00Z",
+      "n_books": 21,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.675,
+      "model_prob": 0.596,
+      "kalshi_yes_cents": 69.0,
+      "kalshi_no_cents": 32.0,
+      "model_vs_market_pts": -7.9,
+      "market_vs_kalshi_pts": -1.5,
+      "model_vs_kalshi_yes_pts": -9.4,
+      "model_vs_kalshi_no_pts": 8.4,
+      "signal": 7.9,
+      "picks": [
+        [
+          "NO",
+          "model",
+          8.4
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.6828,
+      "sharp_vs_retail_pts": 0.8,
+      "line_move": "spread +3.5 \u2192 +6.5 (toward the underdog); total 47.5 \u2192 43.5 (down 4)"
     }
   ],
   "all_ranked": [
     {
+      "game_key": "26DEC26UVANW",
+      "event_ticker": "KXNCAAFSPREAD-26DEC26UVANW",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC26UVANW-NW7",
+      "sport": "cfb",
+      "bet_type": "spread",
+      "label": "Northwestern Wildcats -6.5 vs Virginia Cavaliers (KXNCAAFSPREAD-26DEC26UVANW)",
+      "yes_side": "Northwestern Wildcats -6.5",
+      "commence_time": "2026-12-26T17:06:04Z",
+      "n_books": 1,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.461,
+      "model_prob": 0.331,
+      "kalshi_yes_cents": 6.0,
+      "kalshi_no_cents": 95.0,
+      "model_vs_market_pts": -13.0,
+      "market_vs_kalshi_pts": 40.1,
+      "model_vs_kalshi_yes_pts": 27.1,
+      "model_vs_kalshi_no_pts": -28.1,
+      "signal": 20.6,
+      "picks": [
+        [
+          "YES",
+          "market",
+          40.1
+        ],
+        [
+          "YES",
+          "model",
+          27.1
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.461,
+      "sharp_vs_retail_pts": null,
+      "line_move": "total 43.5 \u2192 40.5 (down 3)"
+    },
+    {
       "game_key": "27JAN01BYUUGA",
       "event_ticker": "KXNCAAFTOTAL-27JAN01BYUUGA",
       "kalshi_ticker": "KXNCAAFTOTAL-27JAN01BYUUGA-50",
@@ -430,18 +471,18 @@
       "model_coverage": "full",
       "market_prob": 0.504,
       "model_prob": 0.385,
-      "kalshi_yes_cents": 52.0,
-      "kalshi_no_cents": 49.0,
+      "kalshi_yes_cents": 53.0,
+      "kalshi_no_cents": 48.0,
       "model_vs_market_pts": -12.0,
-      "market_vs_kalshi_pts": -1.6,
-      "model_vs_kalshi_yes_pts": -13.6,
-      "model_vs_kalshi_no_pts": 12.5,
+      "market_vs_kalshi_pts": -2.6,
+      "model_vs_kalshi_yes_pts": -14.6,
+      "model_vs_kalshi_no_pts": 13.5,
       "signal": 12.0,
       "picks": [
         [
           "NO",
           "model",
-          12.5
+          13.5
         ]
       ],
       "flags": [],
@@ -452,72 +493,34 @@
     {
       "game_key": "27JAN01IOWAND",
       "event_ticker": "KXNCAAFSPREAD-27JAN01IOWAND",
-      "kalshi_ticker": "KXNCAAFSPREAD-27JAN01IOWAND-ND10",
+      "kalshi_ticker": "KXNCAAFSPREAD-27JAN01IOWAND-ND11",
       "sport": "cfb",
       "bet_type": "spread",
-      "label": "Notre Dame Fighting Irish -9.5 vs Iowa Hawkeyes (KXNCAAFSPREAD-27JAN01IOWAND)",
-      "yes_side": "Notre Dame Fighting Irish -9.5",
+      "label": "Notre Dame Fighting Irish -10.5 vs Iowa Hawkeyes (KXNCAAFSPREAD-27JAN01IOWAND)",
+      "yes_side": "Notre Dame Fighting Irish -10.5",
       "commence_time": "2027-01-01T17:00:00Z",
-      "n_books": 7,
+      "n_books": 1,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.511,
-      "model_prob": 0.631,
-      "kalshi_yes_cents": 52.0,
-      "kalshi_no_cents": 49.0,
-      "model_vs_market_pts": 12.0,
-      "market_vs_kalshi_pts": -0.9,
-      "model_vs_kalshi_yes_pts": 11.1,
-      "model_vs_kalshi_no_pts": -12.1,
-      "signal": 12.0,
+      "market_prob": 0.486,
+      "model_prob": 0.608,
+      "kalshi_yes_cents": 47.0,
+      "kalshi_no_cents": 54.0,
+      "model_vs_market_pts": 12.1,
+      "market_vs_kalshi_pts": 1.6,
+      "model_vs_kalshi_yes_pts": 13.8,
+      "model_vs_kalshi_no_pts": -14.8,
+      "signal": 11.9,
       "picks": [
         [
           "YES",
           "model",
-          11.1
+          13.8
         ]
       ],
       "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": null
-    },
-    {
-      "game_key": "26DEC30LOUAUB",
-      "event_ticker": "KXNCAAFGAME-26DEC30LOUAUB",
-      "kalshi_ticker": "KXNCAAFGAME-26DEC30LOUAUB-LOU",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Louisville Cardinals to beat Auburn Tigers (KXNCAAFGAME-26DEC30LOUAUB)",
-      "yes_side": "Louisville Cardinals",
-      "commence_time": "2026-12-30T16:30:00Z",
-      "n_books": 20,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.296,
-      "model_prob": 0.428,
-      "kalshi_yes_cents": 27.0,
-      "kalshi_no_cents": 74.0,
-      "model_vs_market_pts": 13.2,
-      "market_vs_kalshi_pts": 2.6,
-      "model_vs_kalshi_yes_pts": 15.8,
-      "model_vs_kalshi_no_pts": -16.8,
-      "signal": 11.3,
-      "picks": [
-        [
-          "YES",
-          "market",
-          2.6
-        ],
-        [
-          "YES",
-          "model",
-          15.8
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.2927,
-      "sharp_vs_retail_pts": -0.2,
       "line_move": null
     },
     {
@@ -529,28 +532,66 @@
       "label": "UCF Knights -3.5 vs Minnesota Golden Gophers (KXNCAAFSPREAD-26DEC26MINNUCF)",
       "yes_side": "UCF Knights -3.5",
       "commence_time": "2026-12-27T00:30:00Z",
-      "n_books": 17,
+      "n_books": 9,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.498,
+      "market_prob": 0.496,
       "model_prob": 0.367,
-      "kalshi_yes_cents": 51.0,
-      "kalshi_no_cents": 50.0,
-      "model_vs_market_pts": -13.1,
-      "market_vs_kalshi_pts": -1.2,
-      "model_vs_kalshi_yes_pts": -14.3,
-      "model_vs_kalshi_no_pts": 13.3,
-      "signal": 11.3,
+      "kalshi_yes_cents": 49.0,
+      "kalshi_no_cents": 52.0,
+      "model_vs_market_pts": -12.9,
+      "market_vs_kalshi_pts": 0.6,
+      "model_vs_kalshi_yes_pts": -12.3,
+      "model_vs_kalshi_no_pts": 11.3,
+      "signal": 11.5,
       "picks": [
         [
           "NO",
           "model",
-          13.3
+          11.3
         ]
       ],
       "flags": [],
-      "sharp_prob": 0.5044,
-      "sharp_vs_retail_pts": 1.1,
+      "sharp_prob": 0.5092,
+      "sharp_vs_retail_pts": 2.5,
+      "line_move": null
+    },
+    {
+      "game_key": "26DEC30LOUAUB",
+      "event_ticker": "KXNCAAFGAME-26DEC30LOUAUB",
+      "kalshi_ticker": "KXNCAAFGAME-26DEC30LOUAUB-LOU",
+      "sport": "cfb",
+      "bet_type": "moneyline",
+      "label": "Louisville Cardinals to beat Auburn Tigers (KXNCAAFGAME-26DEC30LOUAUB)",
+      "yes_side": "Louisville Cardinals",
+      "commence_time": "2026-12-30T16:30:00Z",
+      "n_books": 17,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.294,
+      "model_prob": 0.428,
+      "kalshi_yes_cents": 27.0,
+      "kalshi_no_cents": 74.0,
+      "model_vs_market_pts": 13.4,
+      "market_vs_kalshi_pts": 2.4,
+      "model_vs_kalshi_yes_pts": 15.8,
+      "model_vs_kalshi_no_pts": -16.8,
+      "signal": 11.2,
+      "picks": [
+        [
+          "YES",
+          "market",
+          2.4
+        ],
+        [
+          "YES",
+          "model",
+          15.8
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.2941,
+      "sharp_vs_retail_pts": 0.2,
       "line_move": null
     },
     {
@@ -584,40 +625,7 @@
       "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": "spread -11.5 \u2192 -14.5 (toward the favorite); total 45.5 \u2192 47 (up 1.5)"
-    },
-    {
-      "game_key": "26DEC26UVANW",
-      "event_ticker": "KXNCAAFSPREAD-26DEC26UVANW",
-      "kalshi_ticker": "KXNCAAFSPREAD-26DEC26UVANW-NW3",
-      "sport": "cfb",
-      "bet_type": "spread",
-      "label": "Northwestern Wildcats -2.5 vs Virginia Cavaliers (KXNCAAFSPREAD-26DEC26UVANW)",
-      "yes_side": "Northwestern Wildcats -2.5",
-      "commence_time": "2026-12-26T17:00:00Z",
-      "n_books": 14,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.516,
-      "model_prob": 0.423,
-      "kalshi_yes_cents": 53.0,
-      "kalshi_no_cents": 48.0,
-      "model_vs_market_pts": -9.3,
-      "market_vs_kalshi_pts": -1.4,
-      "model_vs_kalshi_yes_pts": -10.7,
-      "model_vs_kalshi_no_pts": 9.7,
-      "signal": 9.3,
-      "picks": [
-        [
-          "NO",
-          "model",
-          9.7
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": 0.5122,
-      "sharp_vs_retail_pts": -0.8,
-      "line_move": "spread -1.5 \u2192 -2.5 (toward the favorite)"
+      "line_move": "spread -11.5 \u2192 -15.25 (toward the favorite); total 45.5 \u2192 47 (up 1.5)"
     },
     {
       "game_key": "27JAN02MEMLT",
@@ -628,15 +636,15 @@
       "label": "Memphis Tigers to beat Louisiana Tech Bulldogs (KXNCAAFGAME-27JAN02MEMLT)",
       "yes_side": "Memphis Tigers",
       "commence_time": "2027-01-02T20:30:00Z",
-      "n_books": 16,
+      "n_books": 17,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.737,
+      "market_prob": 0.736,
       "model_prob": 0.646,
       "kalshi_yes_cents": 77.0,
       "kalshi_no_cents": 25.0,
       "model_vs_market_pts": -9.0,
-      "market_vs_kalshi_pts": -3.3,
+      "market_vs_kalshi_pts": -3.4,
       "model_vs_kalshi_yes_pts": -12.4,
       "model_vs_kalshi_no_pts": 10.4,
       "signal": 9.0,
@@ -648,44 +656,9 @@
         ]
       ],
       "flags": [],
-      "sharp_prob": 0.7347,
-      "sharp_vs_retail_pts": -0.3,
+      "sharp_prob": 0.7356,
+      "sharp_vs_retail_pts": -0.2,
       "line_move": "spread +3 \u2192 +8.5 (toward the underdog); total 59.5 \u2192 55.5 (down 4)"
-    },
-    {
-      "game_key": "26DEC31USCMISS",
-      "event_ticker": "KXNCAAFTOTAL-26DEC31USCMISS",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC31USCMISS-62",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 61.5 (KXNCAAFTOTAL-26DEC31USCMISS)",
-      "yes_side": "Over 61.5",
-      "commence_time": "2026-12-31T20:45:00Z",
-      "n_books": 4,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.504,
-      "model_prob": 0.331,
-      "kalshi_yes_cents": 54.0,
-      "kalshi_no_cents": 50.0,
-      "model_vs_market_pts": -17.3,
-      "market_vs_kalshi_pts": -3.6,
-      "model_vs_kalshi_yes_pts": -20.9,
-      "model_vs_kalshi_no_pts": 16.9,
-      "signal": 8.8,
-      "picks": [
-        [
-          "NO",
-          "model",
-          16.9
-        ]
-      ],
-      "flags": [
-        "model total outlier (-17 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": 0.5108,
-      "sharp_vs_retail_pts": 1.4,
-      "line_move": "spread +0.5 \u2192 +1.5 (toward the underdog); total 60.5 \u2192 62 (up 1.5)"
     },
     {
       "game_key": "26DEC30PSUUK",
@@ -696,18 +669,18 @@
       "label": "Over 44.5 (KXNCAAFTOTAL-26DEC30PSUUK)",
       "yes_side": "Over 44.5",
       "commence_time": "2026-12-30T20:00:00Z",
-      "n_books": 4,
+      "n_books": 6,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.514,
+      "market_prob": 0.513,
       "model_prob": 0.428,
-      "kalshi_yes_cents": 54.0,
+      "kalshi_yes_cents": 53.0,
       "kalshi_no_cents": 50.0,
-      "model_vs_market_pts": -8.6,
-      "market_vs_kalshi_pts": -2.6,
-      "model_vs_kalshi_yes_pts": -11.2,
+      "model_vs_market_pts": -8.5,
+      "market_vs_kalshi_pts": -1.7,
+      "model_vs_kalshi_yes_pts": -10.2,
       "model_vs_kalshi_no_pts": 7.2,
-      "signal": 8.6,
+      "signal": 8.5,
       "picks": [
         [
           "NO",
@@ -719,46 +692,6 @@
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
       "line_move": "total 46.5 \u2192 45 (down 1.5)"
-    },
-    {
-      "game_key": "26DEC29HOUORE",
-      "event_ticker": "KXNCAAFTOTAL-26DEC29HOUORE",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC29HOUORE-57",
-      "sport": "cfb",
-      "bet_type": "total",
-      "label": "Over 56.5 (KXNCAAFTOTAL-26DEC29HOUORE)",
-      "yes_side": "Over 56.5",
-      "commence_time": "2026-12-30T02:00:00Z",
-      "n_books": 3,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.503,
-      "model_prob": 0.326,
-      "kalshi_yes_cents": 54.0,
-      "kalshi_no_cents": 47.0,
-      "model_vs_market_pts": -17.6,
-      "market_vs_kalshi_pts": -3.7,
-      "model_vs_kalshi_yes_pts": -21.4,
-      "model_vs_kalshi_no_pts": 20.4,
-      "signal": 8.6,
-      "picks": [
-        [
-          "NO",
-          "market",
-          2.7
-        ],
-        [
-          "NO",
-          "model",
-          20.4
-        ]
-      ],
-      "flags": [
-        "model total outlier (-18 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": "spread -4 \u2192 -3 (toward the underdog); total 55.5 \u2192 57.5 (up 2)"
     },
     {
       "game_key": "26DEC30MIAUTAH",
@@ -774,18 +707,18 @@
       "model_coverage": "full",
       "market_prob": 0.497,
       "model_prob": 0.68,
-      "kalshi_yes_cents": 51.0,
-      "kalshi_no_cents": 50.0,
+      "kalshi_yes_cents": 48.0,
+      "kalshi_no_cents": 53.0,
       "model_vs_market_pts": 18.2,
-      "market_vs_kalshi_pts": -1.3,
-      "model_vs_kalshi_yes_pts": 17.0,
-      "model_vs_kalshi_no_pts": -18.0,
+      "market_vs_kalshi_pts": 1.7,
+      "model_vs_kalshi_yes_pts": 20.0,
+      "model_vs_kalshi_no_pts": -21.0,
       "signal": 8.3,
       "picks": [
         [
           "YES",
           "model",
-          17.0
+          20.0
         ]
       ],
       "flags": [
@@ -807,64 +740,134 @@
       "n_books": 13,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.498,
+      "market_prob": 0.497,
       "model_prob": 0.579,
-      "kalshi_yes_cents": 49.0,
-      "kalshi_no_cents": 52.0,
-      "model_vs_market_pts": 8.1,
-      "market_vs_kalshi_pts": 0.8,
-      "model_vs_kalshi_yes_pts": 8.9,
-      "model_vs_kalshi_no_pts": -9.9,
-      "signal": 8.1,
+      "kalshi_yes_cents": 52.0,
+      "kalshi_no_cents": 49.0,
+      "model_vs_market_pts": 8.2,
+      "market_vs_kalshi_pts": -2.3,
+      "model_vs_kalshi_yes_pts": 5.9,
+      "model_vs_kalshi_no_pts": -6.9,
+      "signal": 8.2,
       "picks": [
         [
           "YES",
           "model",
-          8.9
+          5.9
         ]
       ],
       "flags": [],
       "sharp_prob": 0.5,
       "sharp_vs_retail_pts": 0.4,
-      "line_move": "spread -4.5 \u2192 -5.5 (toward the favorite)"
+      "line_move": "spread -4.5 \u2192 -6.5 (toward the favorite)"
     },
     {
-      "game_key": "26DEC28ARMYVT",
-      "event_ticker": "KXNCAAFTOTAL-26DEC28ARMYVT",
-      "kalshi_ticker": "KXNCAAFTOTAL-26DEC28ARMYVT-50",
+      "game_key": "26DEC31USCMISS",
+      "event_ticker": "KXNCAAFTOTAL-26DEC31USCMISS",
+      "kalshi_ticker": "KXNCAAFTOTAL-26DEC31USCMISS-63",
       "sport": "cfb",
       "bet_type": "total",
-      "label": "Over 49.5 (KXNCAAFTOTAL-26DEC28ARMYVT)",
-      "yes_side": "Over 49.5",
-      "commence_time": "2026-12-28T19:00:00Z",
-      "n_books": 2,
+      "label": "Over 62.5 (KXNCAAFTOTAL-26DEC31USCMISS)",
+      "yes_side": "Over 62.5",
+      "commence_time": "2026-12-31T20:45:00Z",
+      "n_books": 1,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.503,
-      "model_prob": 0.428,
-      "kalshi_yes_cents": 47.0,
-      "kalshi_no_cents": 54.0,
-      "model_vs_market_pts": -7.5,
-      "market_vs_kalshi_pts": 3.3,
-      "model_vs_kalshi_yes_pts": -4.2,
-      "model_vs_kalshi_no_pts": 3.2,
-      "signal": 7.5,
+      "market_prob": 0.496,
+      "model_prob": 0.308,
+      "kalshi_yes_cents": 59.0,
+      "kalshi_no_cents": 43.0,
+      "model_vs_market_pts": -18.7,
+      "market_vs_kalshi_pts": -9.4,
+      "model_vs_kalshi_yes_pts": -28.1,
+      "model_vs_kalshi_no_pts": 26.2,
+      "signal": 8.0,
       "picks": [
         [
-          "YES",
+          "NO",
           "market",
-          3.3
+          7.4
         ],
         [
           "NO",
           "model",
-          3.2
+          26.2
+        ]
+      ],
+      "flags": [
+        "model total outlier (-19 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread +0.5 \u2192 +1.5 (toward the underdog); total 60.5 \u2192 63.5 (up 3)"
+    },
+    {
+      "game_key": "26DEC26MRSHCMU",
+      "event_ticker": "KXNCAAFGAME-26DEC26MRSHCMU",
+      "kalshi_ticker": "KXNCAAFGAME-26DEC26MRSHCMU-MRSH",
+      "sport": "cfb",
+      "bet_type": "moneyline",
+      "label": "Marshall Thundering Herd to beat Central Michigan Chippewas (KXNCAAFGAME-26DEC26MRSHCMU)",
+      "yes_side": "Marshall Thundering Herd",
+      "commence_time": "2026-12-26T22:30:00Z",
+      "n_books": 21,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.675,
+      "model_prob": 0.596,
+      "kalshi_yes_cents": 69.0,
+      "kalshi_no_cents": 32.0,
+      "model_vs_market_pts": -7.9,
+      "market_vs_kalshi_pts": -1.5,
+      "model_vs_kalshi_yes_pts": -9.4,
+      "model_vs_kalshi_no_pts": 8.4,
+      "signal": 7.9,
+      "picks": [
+        [
+          "NO",
+          "model",
+          8.4
         ]
       ],
       "flags": [],
+      "sharp_prob": 0.6828,
+      "sharp_vs_retail_pts": 0.8,
+      "line_move": "spread +3.5 \u2192 +6.5 (toward the underdog); total 47.5 \u2192 43.5 (down 4)"
+    },
+    {
+      "game_key": "27JAN03DETCHI",
+      "event_ticker": "KXNFLGAME-27JAN03DETCHI",
+      "kalshi_ticker": "KXNFLGAME-27JAN03DETCHI-DET",
+      "sport": "nfl",
+      "bet_type": "moneyline",
+      "label": "Detroit Lions to beat Chicago Bears (KXNFLGAME-27JAN03DETCHI)",
+      "yes_side": "Detroit Lions",
+      "commence_time": "2027-01-03T21:25:00Z",
+      "n_books": 12,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.375,
+      "model_prob": 0.566,
+      "kalshi_yes_cents": 39.0,
+      "kalshi_no_cents": 63.0,
+      "model_vs_market_pts": 19.1,
+      "market_vs_kalshi_pts": -1.5,
+      "model_vs_kalshi_yes_pts": 17.6,
+      "model_vs_kalshi_no_pts": -19.6,
+      "signal": 7.7,
+      "picks": [
+        [
+          "YES",
+          "model",
+          17.6
+        ]
+      ],
+      "flags": [
+        "model outlier (+19 pts vs market -- verify, likely model error)"
+      ],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": "spread -3.5 \u2192 -2 (toward the underdog); total 50.5 \u2192 48.5 (down 2)"
+      "line_move": null
     },
     {
       "game_key": "26DEC31FLANEB",
@@ -875,18 +878,18 @@
       "label": "Over 47.5 (KXNCAAFTOTAL-26DEC31FLANEB)",
       "yes_side": "Over 47.5",
       "commence_time": "2026-12-31T17:00:00Z",
-      "n_books": 7,
+      "n_books": 9,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.495,
+      "market_prob": 0.493,
       "model_prob": 0.295,
       "kalshi_yes_cents": 50.0,
       "kalshi_no_cents": 53.0,
-      "model_vs_market_pts": -20.0,
-      "market_vs_kalshi_pts": -0.5,
+      "model_vs_market_pts": -19.8,
+      "market_vs_kalshi_pts": -0.7,
       "model_vs_kalshi_yes_pts": -20.5,
       "model_vs_kalshi_no_pts": 17.4,
-      "signal": 7.2,
+      "signal": 7.3,
       "picks": [
         [
           "NO",
@@ -898,43 +901,83 @@
         "model total outlier (-20 pts vs market -- verify, likely model error)"
       ],
       "sharp_prob": 0.5,
-      "sharp_vs_retail_pts": 0.6,
+      "sharp_vs_retail_pts": 0.9,
       "line_move": null
     },
     {
-      "game_key": "27JAN01TEXWAKE",
-      "event_ticker": "KXNCAAFGAME-27JAN01TEXWAKE",
-      "kalshi_ticker": "KXNCAAFGAME-27JAN01TEXWAKE-WAKE",
+      "game_key": "26DEC29HOUORE",
+      "event_ticker": "KXNCAAFTOTAL-26DEC29HOUORE",
+      "kalshi_ticker": "KXNCAAFTOTAL-26DEC29HOUORE-58",
       "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Wake Forest Demon Deacons to beat Texas Longhorns (KXNCAAFGAME-27JAN01TEXWAKE)",
-      "yes_side": "Wake Forest Demon Deacons",
-      "commence_time": "2027-01-02T01:00:00Z",
-      "n_books": 17,
+      "bet_type": "total",
+      "label": "Over 57.5 (KXNCAAFTOTAL-26DEC29HOUORE)",
+      "yes_side": "Over 57.5",
+      "commence_time": "2026-12-30T02:00:00Z",
+      "n_books": 3,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.394,
-      "model_prob": 0.182,
-      "kalshi_yes_cents": 40.0,
-      "kalshi_no_cents": 61.0,
-      "model_vs_market_pts": -21.2,
-      "market_vs_kalshi_pts": -0.7,
-      "model_vs_kalshi_yes_pts": -21.8,
-      "model_vs_kalshi_no_pts": 20.8,
+      "market_prob": 0.515,
+      "model_prob": 0.304,
+      "kalshi_yes_cents": 57.0,
+      "kalshi_no_cents": 44.0,
+      "model_vs_market_pts": -21.1,
+      "market_vs_kalshi_pts": -5.5,
+      "model_vs_kalshi_yes_pts": -26.6,
+      "model_vs_kalshi_no_pts": 25.6,
       "signal": 6.5,
       "picks": [
         [
           "NO",
+          "market",
+          4.5
+        ],
+        [
+          "NO",
           "model",
-          20.8
+          25.6
         ]
       ],
       "flags": [
-        "model outlier (-21 pts vs market -- verify, likely model error)"
+        "model total outlier (-21 pts vs market -- verify, likely model error)"
       ],
-      "sharp_prob": 0.3974,
-      "sharp_vs_retail_pts": 0.2,
-      "line_move": null
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread -4 \u2192 -3 (toward the underdog); total 55.5 \u2192 58.5 (up 3)"
+    },
+    {
+      "game_key": "27JAN01TEXWAKE",
+      "event_ticker": "KXNCAAFGAME-27JAN01TEXWAKE",
+      "kalshi_ticker": "KXNCAAFGAME-27JAN01TEXWAKE-TEX",
+      "sport": "cfb",
+      "bet_type": "moneyline",
+      "label": "Texas Longhorns to beat Wake Forest Demon Deacons (KXNCAAFGAME-27JAN01TEXWAKE)",
+      "yes_side": "Texas Longhorns",
+      "commence_time": "2027-01-02T01:00:00Z",
+      "n_books": 17,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.606,
+      "model_prob": 0.818,
+      "kalshi_yes_cents": 62.0,
+      "kalshi_no_cents": 39.0,
+      "model_vs_market_pts": 21.2,
+      "market_vs_kalshi_pts": -1.4,
+      "model_vs_kalshi_yes_pts": 19.8,
+      "model_vs_kalshi_no_pts": -20.8,
+      "signal": 6.5,
+      "picks": [
+        [
+          "YES",
+          "model",
+          19.8
+        ]
+      ],
+      "flags": [
+        "model outlier (+21 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": 0.6019,
+      "sharp_vs_retail_pts": -0.3,
+      "line_move": "total 51.5 \u2192 50.5 (down 1)"
     },
     {
       "game_key": "26DEC31BAYMIZZ",
@@ -987,7 +1030,7 @@
       "model_prob": 0.925,
       "kalshi_yes_cents": 71.0,
       "kalshi_no_cents": 30.0,
-      "model_vs_market_pts": 21.8,
+      "model_vs_market_pts": 21.9,
       "market_vs_kalshi_pts": -0.4,
       "model_vs_kalshi_yes_pts": 21.5,
       "model_vs_kalshi_no_pts": -22.5,
@@ -1007,41 +1050,6 @@
       "line_move": null
     },
     {
-      "game_key": "27JAN03LVARI",
-      "event_ticker": "KXNFLGAME-27JAN03LVARI",
-      "kalshi_ticker": "KXNFLGAME-27JAN03LVARI-ARI",
-      "sport": "nfl",
-      "bet_type": "moneyline",
-      "label": "Arizona Cardinals to beat Las Vegas Raiders (KXNFLGAME-27JAN03LVARI)",
-      "yes_side": "Arizona Cardinals",
-      "commence_time": "2027-01-03T21:05:00Z",
-      "n_books": 11,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.398,
-      "model_prob": 0.723,
-      "kalshi_yes_cents": 39.0,
-      "kalshi_no_cents": 64.0,
-      "model_vs_market_pts": 32.5,
-      "market_vs_kalshi_pts": 0.8,
-      "model_vs_kalshi_yes_pts": 33.3,
-      "model_vs_kalshi_no_pts": -36.3,
-      "signal": 3.8,
-      "picks": [
-        [
-          "YES",
-          "model",
-          33.3
-        ]
-      ],
-      "flags": [
-        "model outlier (+32 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": null
-    },
-    {
       "game_key": "26DEC26JMUPITT",
       "event_ticker": "KXNCAAFTOTAL-26DEC26JMUPITT",
       "kalshi_ticker": "KXNCAAFTOTAL-26DEC26JMUPITT-52",
@@ -1049,24 +1057,110 @@
       "bet_type": "total",
       "label": "Over 51.5 (KXNCAAFTOTAL-26DEC26JMUPITT)",
       "yes_side": "Over 51.5",
-      "commence_time": "2026-12-26T19:00:00Z",
-      "n_books": 3,
+      "commence_time": "2026-12-26T19:03:38Z",
+      "n_books": 1,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.482,
+      "market_prob": 0.49,
       "model_prob": 0.458,
-      "kalshi_yes_cents": 47.0,
-      "kalshi_no_cents": 55.0,
-      "model_vs_market_pts": -2.4,
-      "market_vs_kalshi_pts": 1.2,
-      "model_vs_kalshi_yes_pts": -1.2,
-      "model_vs_kalshi_no_pts": -0.8,
-      "signal": 3.2,
-      "picks": [],
+      "kalshi_yes_cents": 41.0,
+      "kalshi_no_cents": 60.0,
+      "model_vs_market_pts": -3.2,
+      "market_vs_kalshi_pts": 8.0,
+      "model_vs_kalshi_yes_pts": 4.8,
+      "model_vs_kalshi_no_pts": -5.8,
+      "signal": 4.5,
+      "picks": [
+        [
+          "YES",
+          "market",
+          8.0
+        ],
+        [
+          "YES",
+          "model",
+          4.8
+        ]
+      ],
       "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": "spread +3.5 \u2192 +6 (toward the underdog); total 51.5 \u2192 50.5 (down 1)"
+      "line_move": "spread +5 \u2192 +9 (toward the underdog); total 51.5 \u2192 48.5 (down 3)"
+    },
+    {
+      "game_key": "27JAN03LVARI",
+      "event_ticker": "KXNFLGAME-27JAN03LVARI",
+      "kalshi_ticker": "KXNFLGAME-27JAN03LVARI-LV",
+      "sport": "nfl",
+      "bet_type": "moneyline",
+      "label": "Las Vegas Raiders to beat Arizona Cardinals (KXNFLGAME-27JAN03LVARI)",
+      "yes_side": "Las Vegas Raiders",
+      "commence_time": "2027-01-03T21:05:00Z",
+      "n_books": 11,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.602,
+      "model_prob": 0.277,
+      "kalshi_yes_cents": 64.0,
+      "kalshi_no_cents": 39.0,
+      "model_vs_market_pts": -32.5,
+      "market_vs_kalshi_pts": -3.8,
+      "model_vs_kalshi_yes_pts": -36.3,
+      "model_vs_kalshi_no_pts": 33.3,
+      "signal": 3.8,
+      "picks": [
+        [
+          "NO",
+          "model",
+          33.3
+        ]
+      ],
+      "flags": [
+        "model outlier (-32 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": null
+    },
+    {
+      "game_key": "26DEC28ARMYVT",
+      "event_ticker": "KXNCAAFSPREAD-26DEC28ARMYVT",
+      "kalshi_ticker": "KXNCAAFSPREAD-26DEC28ARMYVT-VT3",
+      "sport": "cfb",
+      "bet_type": "spread",
+      "label": "Virginia Tech Hokies -2.5 vs Army Black Knights (KXNCAAFSPREAD-26DEC28ARMYVT)",
+      "yes_side": "Virginia Tech Hokies -2.5",
+      "commence_time": "2026-12-28T19:00:00Z",
+      "n_books": 2,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.49,
+      "model_prob": 0.755,
+      "kalshi_yes_cents": 46.0,
+      "kalshi_no_cents": 55.0,
+      "model_vs_market_pts": 26.5,
+      "market_vs_kalshi_pts": 3.0,
+      "model_vs_kalshi_yes_pts": 29.5,
+      "model_vs_kalshi_no_pts": -30.5,
+      "signal": 3.3,
+      "picks": [
+        [
+          "YES",
+          "market",
+          3.0
+        ],
+        [
+          "YES",
+          "model",
+          29.5
+        ]
+      ],
+      "flags": [
+        "model outlier (+26 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread -3.5 \u2192 -1.5 (toward the underdog); total 50.5 \u2192 46.25 (down 4.25)"
     },
     {
       "game_key": "27JAN02OHIONDSU",
@@ -1094,33 +1188,6 @@
       "sharp_prob": 0.2294,
       "sharp_vs_retail_pts": -0.2,
       "line_move": null
-    },
-    {
-      "game_key": "26DEC26MRSHCMU",
-      "event_ticker": "KXNCAAFSPREAD-26DEC26MRSHCMU",
-      "kalshi_ticker": "KXNCAAFSPREAD-26DEC26MRSHCMU-MRSH4",
-      "sport": "cfb",
-      "bet_type": "spread",
-      "label": "Marshall Thundering Herd -3.5 vs Central Michigan Chippewas (KXNCAAFSPREAD-26DEC26MRSHCMU)",
-      "yes_side": "Marshall Thundering Herd -3.5",
-      "commence_time": "2026-12-26T22:30:00Z",
-      "n_books": 16,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.501,
-      "model_prob": 0.512,
-      "kalshi_yes_cents": 52.0,
-      "kalshi_no_cents": 49.0,
-      "model_vs_market_pts": 1.1,
-      "market_vs_kalshi_pts": -1.9,
-      "model_vs_kalshi_yes_pts": -0.8,
-      "model_vs_kalshi_no_pts": -0.2,
-      "signal": 1.9,
-      "picks": [],
-      "flags": [],
-      "sharp_prob": 0.5011,
-      "sharp_vs_retail_pts": 0.1,
-      "line_move": "spread +2.5 \u2192 +3.5 (toward the underdog); total 48.5 \u2192 44.5 (down 4)"
     }
   ]
 }
