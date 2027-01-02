@@ -1,76 +1,71 @@
 {
-  "generated_at": "2027-01-02T03:11:13.985462+00:00",
+  "generated_at": "2027-01-02T20:32:53.785202+00:00",
   "scan_file": "scan_result.json",
   "shortlist": [
     {
-      "game_key": "27JAN02MEMLT",
-      "event_ticker": "KXNCAAFSPREAD-27JAN02MEMLT",
-      "kalshi_ticker": "KXNCAAFSPREAD-27JAN02MEMLT-MEM12",
+      "game_key": "27JAN02OHIONDSU",
+      "event_ticker": "KXNCAAFSPREAD-27JAN02OHIONDSU",
+      "kalshi_ticker": "KXNCAAFSPREAD-27JAN02OHIONDSU-NDSU8",
       "sport": "cfb",
       "bet_type": "spread",
-      "label": "Memphis Tigers -11.5 vs Louisiana Tech Bulldogs (KXNCAAFSPREAD-27JAN02MEMLT)",
-      "yes_side": "Memphis Tigers -11.5",
-      "commence_time": "2027-01-02T21:00:00Z",
-      "n_books": 2,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.504,
-      "model_prob": 0.374,
-      "kalshi_yes_cents": 55.0,
-      "kalshi_no_cents": 46.0,
-      "model_vs_market_pts": -13.0,
-      "market_vs_kalshi_pts": -4.6,
-      "model_vs_kalshi_yes_pts": -17.6,
-      "model_vs_kalshi_no_pts": 16.6,
-      "signal": 11.4,
-      "picks": [
-        [
-          "NO",
-          "market",
-          3.6
-        ],
-        [
-          "NO",
-          "model",
-          16.6
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": "spread +3 \u2192 +13 (toward the underdog); total 59.5 \u2192 54.5 (down 5)"
-    },
-    {
-      "game_key": "27JAN15NDUTAH",
-      "event_ticker": "KXNCAAFGAME-27JAN15NDUTAH",
-      "kalshi_ticker": "KXNCAAFGAME-27JAN15NDUTAH-ND",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Notre Dame Fighting Irish to beat Utah Utes (KXNCAAFGAME-27JAN15NDUTAH)",
-      "yes_side": "Notre Dame Fighting Irish",
-      "commence_time": "2027-01-16T00:30:00Z",
+      "label": "North Dakota State Bison -7.5 vs Ohio Bobcats (KXNCAAFSPREAD-27JAN02OHIONDSU)",
+      "yes_side": "North Dakota State Bison -7.5",
+      "commence_time": "2027-01-02T21:30:00Z",
       "n_books": 12,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.661,
-      "model_prob": 0.798,
-      "kalshi_yes_cents": 67.0,
-      "kalshi_no_cents": 34.0,
-      "model_vs_market_pts": 13.8,
-      "market_vs_kalshi_pts": -0.9,
-      "model_vs_kalshi_yes_pts": 12.8,
-      "model_vs_kalshi_no_pts": -13.9,
-      "signal": 10.9,
+      "market_prob": 0.494,
+      "model_prob": 0.624,
+      "kalshi_yes_cents": 49.0,
+      "kalshi_no_cents": 52.0,
+      "model_vs_market_pts": 12.9,
+      "market_vs_kalshi_pts": 0.4,
+      "model_vs_kalshi_yes_pts": 13.4,
+      "model_vs_kalshi_no_pts": -14.4,
+      "signal": 11.5,
       "picks": [
         [
           "YES",
           "model",
-          12.8
+          13.4
         ]
       ],
       "flags": [],
-      "sharp_prob": 0.6642,
+      "sharp_prob": 0.5,
       "sharp_vs_retail_pts": 0.5,
+      "line_move": "spread -10.5 \u2192 -7.5 (toward the underdog); total 44.5 \u2192 43.5 (down 1)"
+    },
+    {
+      "game_key": "27JAN15NDUTAH",
+      "event_ticker": "KXNCAAFGAME-27JAN15NDUTAH",
+      "kalshi_ticker": "KXNCAAFGAME-27JAN15NDUTAH-UTAH",
+      "sport": "cfb",
+      "bet_type": "moneyline",
+      "label": "Utah Utes to beat Notre Dame Fighting Irish (KXNCAAFGAME-27JAN15NDUTAH)",
+      "yes_side": "Utah Utes",
+      "commence_time": "2027-01-16T00:30:00Z",
+      "n_books": 18,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.346,
+      "model_prob": 0.202,
+      "kalshi_yes_cents": 35.0,
+      "kalshi_no_cents": 66.0,
+      "model_vs_market_pts": -14.4,
+      "market_vs_kalshi_pts": -0.4,
+      "model_vs_kalshi_yes_pts": -14.8,
+      "model_vs_kalshi_no_pts": 13.8,
+      "signal": 10.6,
+      "picks": [
+        [
+          "NO",
+          "model",
+          13.8
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.3483,
+      "sharp_vs_retail_pts": 0.3,
       "line_move": null
     },
     {
@@ -82,202 +77,169 @@
       "label": "Over 48.5 (KXNFLTOTAL-27JAN03DETCHI)",
       "yes_side": "Over 48.5",
       "commence_time": "2027-01-03T21:26:00Z",
-      "n_books": 2,
+      "n_books": 8,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.505,
+      "market_prob": 0.509,
       "model_prob": 0.363,
-      "kalshi_yes_cents": 53.0,
-      "kalshi_no_cents": 48.0,
-      "model_vs_market_pts": -14.2,
-      "market_vs_kalshi_pts": -2.5,
-      "model_vs_kalshi_yes_pts": -16.7,
-      "model_vs_kalshi_no_pts": 15.7,
-      "signal": 10.7,
+      "kalshi_yes_cents": 52.0,
+      "kalshi_no_cents": 49.0,
+      "model_vs_market_pts": -14.6,
+      "market_vs_kalshi_pts": -1.1,
+      "model_vs_kalshi_yes_pts": -15.7,
+      "model_vs_kalshi_no_pts": 14.7,
+      "signal": 10.4,
       "picks": [
         [
           "NO",
           "model",
-          15.7
+          14.7
         ]
       ],
       "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": "spread -3.5 \u2192 -5.5 (toward the favorite); total 52.5 \u2192 49.5 (down 3)"
+      "line_move": null
     },
     {
-      "game_key": "27JAN02OHIONDSU",
-      "event_ticker": "KXNCAAFSPREAD-27JAN02OHIONDSU",
-      "kalshi_ticker": "KXNCAAFSPREAD-27JAN02OHIONDSU-NDSU11",
+      "game_key": "27JAN02MEMLT",
+      "event_ticker": "KXNCAAFSPREAD-27JAN02MEMLT",
+      "kalshi_ticker": "KXNCAAFSPREAD-27JAN02MEMLT-MEM15",
       "sport": "cfb",
       "bet_type": "spread",
-      "label": "North Dakota State Bison -10.5 vs Ohio Bobcats (KXNCAAFSPREAD-27JAN02OHIONDSU)",
-      "yes_side": "North Dakota State Bison -10.5",
-      "commence_time": "2027-01-02T21:30:00Z",
-      "n_books": 4,
+      "label": "Memphis Tigers -14.5 vs Louisiana Tech Bulldogs (KXNCAAFSPREAD-27JAN02MEMLT)",
+      "yes_side": "Memphis Tigers -14.5",
+      "commence_time": "2027-01-02T21:05:00Z",
+      "n_books": 1,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.49,
-      "model_prob": 0.553,
-      "kalshi_yes_cents": 48.0,
-      "kalshi_no_cents": 53.0,
-      "model_vs_market_pts": 6.3,
-      "market_vs_kalshi_pts": 1.0,
-      "model_vs_kalshi_yes_pts": 7.3,
-      "model_vs_kalshi_no_pts": -8.3,
-      "signal": 6.3,
+      "market_prob": 0.5,
+      "model_prob": 0.307,
+      "kalshi_yes_cents": 55.0,
+      "kalshi_no_cents": 46.0,
+      "model_vs_market_pts": -19.2,
+      "market_vs_kalshi_pts": -5.0,
+      "model_vs_kalshi_yes_pts": -24.3,
+      "model_vs_kalshi_no_pts": 23.2,
+      "signal": 7.7,
       "picks": [
         [
-          "YES",
+          "NO",
+          "market",
+          4.0
+        ],
+        [
+          "NO",
           "model",
-          7.3
+          23.2
         ]
       ],
-      "flags": [],
-      "sharp_prob": 0.4933,
-      "sharp_vs_retail_pts": 0.6,
-      "line_move": "total 44.5 \u2192 43.5 (down 1)"
+      "flags": [
+        "model outlier (-19 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread +8.5 \u2192 +17 (toward the underdog); total 55.5 \u2192 52.5 (down 3)"
     },
     {
       "game_key": "27JAN03LVARI",
       "event_ticker": "KXNFLTOTAL-27JAN03LVARI",
-      "kalshi_ticker": "KXNFLTOTAL-27JAN03LVARI-48",
+      "kalshi_ticker": "KXNFLTOTAL-27JAN03LVARI-47",
       "sport": "nfl",
       "bet_type": "total",
-      "label": "Over 47.5 (KXNFLTOTAL-27JAN03LVARI)",
-      "yes_side": "Over 47.5",
+      "label": "Over 46.5 (KXNFLTOTAL-27JAN03LVARI)",
+      "yes_side": "Over 46.5",
       "commence_time": "2027-01-03T21:06:00Z",
-      "n_books": 2,
+      "n_books": 1,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.464,
-      "model_prob": 0.401,
+      "market_prob": 0.488,
+      "model_prob": 0.44,
       "kalshi_yes_cents": 48.0,
-      "kalshi_no_cents": 54.0,
-      "model_vs_market_pts": -6.3,
-      "market_vs_kalshi_pts": -1.6,
-      "model_vs_kalshi_yes_pts": -7.9,
-      "model_vs_kalshi_no_pts": 5.9,
-      "signal": 6.3,
+      "kalshi_no_cents": 53.0,
+      "model_vs_market_pts": -4.7,
+      "market_vs_kalshi_pts": 0.8,
+      "model_vs_kalshi_yes_pts": -4.0,
+      "model_vs_kalshi_no_pts": 3.0,
+      "signal": 4.7,
       "picks": [
         [
           "NO",
           "model",
-          5.9
+          3.0
         ]
       ],
       "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": "spread +3 \u2192 +4.5 (toward the underdog); total 45.5 \u2192 46.5 (up 1)"
-    },
-    {
-      "game_key": "27JAN02ISULSU",
-      "event_ticker": "KXNCAAFGAME-27JAN02ISULSU",
-      "kalshi_ticker": "KXNCAAFGAME-27JAN02ISULSU-LSU",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "LSU Tigers to beat Iowa State Cyclones (KXNCAAFGAME-27JAN02ISULSU)",
-      "yes_side": "LSU Tigers",
-      "commence_time": "2027-01-03T00:50:00Z",
-      "n_books": 20,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.687,
-      "model_prob": 0.925,
-      "kalshi_yes_cents": 69.0,
-      "kalshi_no_cents": 32.0,
-      "model_vs_market_pts": 23.7,
-      "market_vs_kalshi_pts": -0.3,
-      "model_vs_kalshi_yes_pts": 23.5,
-      "model_vs_kalshi_no_pts": -24.5,
-      "signal": 5.0,
-      "picks": [
-        [
-          "YES",
-          "model",
-          23.5
-        ]
-      ],
-      "flags": [
-        "model outlier (+24 pts vs market -- verify, likely model error)"
-      ],
-      "sharp_prob": 0.6929,
-      "sharp_vs_retail_pts": 0.6,
       "line_move": null
     }
   ],
   "all_ranked": [
     {
-      "game_key": "27JAN02MEMLT",
-      "event_ticker": "KXNCAAFSPREAD-27JAN02MEMLT",
-      "kalshi_ticker": "KXNCAAFSPREAD-27JAN02MEMLT-MEM12",
+      "game_key": "27JAN02OHIONDSU",
+      "event_ticker": "KXNCAAFSPREAD-27JAN02OHIONDSU",
+      "kalshi_ticker": "KXNCAAFSPREAD-27JAN02OHIONDSU-NDSU8",
       "sport": "cfb",
       "bet_type": "spread",
-      "label": "Memphis Tigers -11.5 vs Louisiana Tech Bulldogs (KXNCAAFSPREAD-27JAN02MEMLT)",
-      "yes_side": "Memphis Tigers -11.5",
-      "commence_time": "2027-01-02T21:00:00Z",
-      "n_books": 2,
-      "match_confidence": 1.0,
-      "model_coverage": "full",
-      "market_prob": 0.504,
-      "model_prob": 0.374,
-      "kalshi_yes_cents": 55.0,
-      "kalshi_no_cents": 46.0,
-      "model_vs_market_pts": -13.0,
-      "market_vs_kalshi_pts": -4.6,
-      "model_vs_kalshi_yes_pts": -17.6,
-      "model_vs_kalshi_no_pts": 16.6,
-      "signal": 11.4,
-      "picks": [
-        [
-          "NO",
-          "market",
-          3.6
-        ],
-        [
-          "NO",
-          "model",
-          16.6
-        ]
-      ],
-      "flags": [],
-      "sharp_prob": null,
-      "sharp_vs_retail_pts": null,
-      "line_move": "spread +3 \u2192 +13 (toward the underdog); total 59.5 \u2192 54.5 (down 5)"
-    },
-    {
-      "game_key": "27JAN15NDUTAH",
-      "event_ticker": "KXNCAAFGAME-27JAN15NDUTAH",
-      "kalshi_ticker": "KXNCAAFGAME-27JAN15NDUTAH-ND",
-      "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "Notre Dame Fighting Irish to beat Utah Utes (KXNCAAFGAME-27JAN15NDUTAH)",
-      "yes_side": "Notre Dame Fighting Irish",
-      "commence_time": "2027-01-16T00:30:00Z",
+      "label": "North Dakota State Bison -7.5 vs Ohio Bobcats (KXNCAAFSPREAD-27JAN02OHIONDSU)",
+      "yes_side": "North Dakota State Bison -7.5",
+      "commence_time": "2027-01-02T21:30:00Z",
       "n_books": 12,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.661,
-      "model_prob": 0.798,
-      "kalshi_yes_cents": 67.0,
-      "kalshi_no_cents": 34.0,
-      "model_vs_market_pts": 13.8,
-      "market_vs_kalshi_pts": -0.9,
-      "model_vs_kalshi_yes_pts": 12.8,
-      "model_vs_kalshi_no_pts": -13.9,
-      "signal": 10.9,
+      "market_prob": 0.494,
+      "model_prob": 0.624,
+      "kalshi_yes_cents": 49.0,
+      "kalshi_no_cents": 52.0,
+      "model_vs_market_pts": 12.9,
+      "market_vs_kalshi_pts": 0.4,
+      "model_vs_kalshi_yes_pts": 13.4,
+      "model_vs_kalshi_no_pts": -14.4,
+      "signal": 11.5,
       "picks": [
         [
           "YES",
           "model",
-          12.8
+          13.4
         ]
       ],
       "flags": [],
-      "sharp_prob": 0.6642,
+      "sharp_prob": 0.5,
       "sharp_vs_retail_pts": 0.5,
+      "line_move": "spread -10.5 \u2192 -7.5 (toward the underdog); total 44.5 \u2192 43.5 (down 1)"
+    },
+    {
+      "game_key": "27JAN15NDUTAH",
+      "event_ticker": "KXNCAAFGAME-27JAN15NDUTAH",
+      "kalshi_ticker": "KXNCAAFGAME-27JAN15NDUTAH-UTAH",
+      "sport": "cfb",
+      "bet_type": "moneyline",
+      "label": "Utah Utes to beat Notre Dame Fighting Irish (KXNCAAFGAME-27JAN15NDUTAH)",
+      "yes_side": "Utah Utes",
+      "commence_time": "2027-01-16T00:30:00Z",
+      "n_books": 18,
+      "match_confidence": 1.0,
+      "model_coverage": "full",
+      "market_prob": 0.346,
+      "model_prob": 0.202,
+      "kalshi_yes_cents": 35.0,
+      "kalshi_no_cents": 66.0,
+      "model_vs_market_pts": -14.4,
+      "market_vs_kalshi_pts": -0.4,
+      "model_vs_kalshi_yes_pts": -14.8,
+      "model_vs_kalshi_no_pts": 13.8,
+      "signal": 10.6,
+      "picks": [
+        [
+          "NO",
+          "model",
+          13.8
+        ]
+      ],
+      "flags": [],
+      "sharp_prob": 0.3483,
+      "sharp_vs_retail_pts": 0.3,
       "line_move": null
     },
     {
@@ -289,130 +251,142 @@
       "label": "Over 48.5 (KXNFLTOTAL-27JAN03DETCHI)",
       "yes_side": "Over 48.5",
       "commence_time": "2027-01-03T21:26:00Z",
-      "n_books": 2,
+      "n_books": 8,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.505,
+      "market_prob": 0.509,
       "model_prob": 0.363,
-      "kalshi_yes_cents": 53.0,
-      "kalshi_no_cents": 48.0,
-      "model_vs_market_pts": -14.2,
-      "market_vs_kalshi_pts": -2.5,
-      "model_vs_kalshi_yes_pts": -16.7,
-      "model_vs_kalshi_no_pts": 15.7,
-      "signal": 10.7,
+      "kalshi_yes_cents": 52.0,
+      "kalshi_no_cents": 49.0,
+      "model_vs_market_pts": -14.6,
+      "market_vs_kalshi_pts": -1.1,
+      "model_vs_kalshi_yes_pts": -15.7,
+      "model_vs_kalshi_no_pts": 14.7,
+      "signal": 10.4,
       "picks": [
         [
           "NO",
           "model",
-          15.7
+          14.7
         ]
       ],
       "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": "spread -3.5 \u2192 -5.5 (toward the favorite); total 52.5 \u2192 49.5 (down 3)"
+      "line_move": null
     },
     {
-      "game_key": "27JAN02OHIONDSU",
-      "event_ticker": "KXNCAAFSPREAD-27JAN02OHIONDSU",
-      "kalshi_ticker": "KXNCAAFSPREAD-27JAN02OHIONDSU-NDSU11",
+      "game_key": "27JAN02MEMLT",
+      "event_ticker": "KXNCAAFSPREAD-27JAN02MEMLT",
+      "kalshi_ticker": "KXNCAAFSPREAD-27JAN02MEMLT-MEM15",
       "sport": "cfb",
       "bet_type": "spread",
-      "label": "North Dakota State Bison -10.5 vs Ohio Bobcats (KXNCAAFSPREAD-27JAN02OHIONDSU)",
-      "yes_side": "North Dakota State Bison -10.5",
-      "commence_time": "2027-01-02T21:30:00Z",
-      "n_books": 4,
+      "label": "Memphis Tigers -14.5 vs Louisiana Tech Bulldogs (KXNCAAFSPREAD-27JAN02MEMLT)",
+      "yes_side": "Memphis Tigers -14.5",
+      "commence_time": "2027-01-02T21:05:00Z",
+      "n_books": 1,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.49,
-      "model_prob": 0.553,
-      "kalshi_yes_cents": 48.0,
-      "kalshi_no_cents": 53.0,
-      "model_vs_market_pts": 6.3,
-      "market_vs_kalshi_pts": 1.0,
-      "model_vs_kalshi_yes_pts": 7.3,
-      "model_vs_kalshi_no_pts": -8.3,
-      "signal": 6.3,
+      "market_prob": 0.5,
+      "model_prob": 0.307,
+      "kalshi_yes_cents": 55.0,
+      "kalshi_no_cents": 46.0,
+      "model_vs_market_pts": -19.2,
+      "market_vs_kalshi_pts": -5.0,
+      "model_vs_kalshi_yes_pts": -24.3,
+      "model_vs_kalshi_no_pts": 23.2,
+      "signal": 7.7,
       "picks": [
         [
-          "YES",
+          "NO",
+          "market",
+          4.0
+        ],
+        [
+          "NO",
           "model",
-          7.3
+          23.2
         ]
       ],
-      "flags": [],
-      "sharp_prob": 0.4933,
-      "sharp_vs_retail_pts": 0.6,
-      "line_move": "total 44.5 \u2192 43.5 (down 1)"
+      "flags": [
+        "model outlier (-19 pts vs market -- verify, likely model error)"
+      ],
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread +8.5 \u2192 +17 (toward the underdog); total 55.5 \u2192 52.5 (down 3)"
     },
     {
       "game_key": "27JAN03LVARI",
       "event_ticker": "KXNFLTOTAL-27JAN03LVARI",
-      "kalshi_ticker": "KXNFLTOTAL-27JAN03LVARI-48",
+      "kalshi_ticker": "KXNFLTOTAL-27JAN03LVARI-47",
       "sport": "nfl",
       "bet_type": "total",
-      "label": "Over 47.5 (KXNFLTOTAL-27JAN03LVARI)",
-      "yes_side": "Over 47.5",
+      "label": "Over 46.5 (KXNFLTOTAL-27JAN03LVARI)",
+      "yes_side": "Over 46.5",
       "commence_time": "2027-01-03T21:06:00Z",
-      "n_books": 2,
+      "n_books": 1,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.464,
-      "model_prob": 0.401,
+      "market_prob": 0.488,
+      "model_prob": 0.44,
       "kalshi_yes_cents": 48.0,
-      "kalshi_no_cents": 54.0,
-      "model_vs_market_pts": -6.3,
-      "market_vs_kalshi_pts": -1.6,
-      "model_vs_kalshi_yes_pts": -7.9,
-      "model_vs_kalshi_no_pts": 5.9,
-      "signal": 6.3,
+      "kalshi_no_cents": 53.0,
+      "model_vs_market_pts": -4.7,
+      "market_vs_kalshi_pts": 0.8,
+      "model_vs_kalshi_yes_pts": -4.0,
+      "model_vs_kalshi_no_pts": 3.0,
+      "signal": 4.7,
       "picks": [
         [
           "NO",
           "model",
-          5.9
+          3.0
         ]
       ],
       "flags": [],
       "sharp_prob": null,
       "sharp_vs_retail_pts": null,
-      "line_move": "spread +3 \u2192 +4.5 (toward the underdog); total 45.5 \u2192 46.5 (up 1)"
+      "line_move": null
     },
     {
       "game_key": "27JAN02ISULSU",
-      "event_ticker": "KXNCAAFGAME-27JAN02ISULSU",
-      "kalshi_ticker": "KXNCAAFGAME-27JAN02ISULSU-LSU",
+      "event_ticker": "KXNCAAFTOTAL-27JAN02ISULSU",
+      "kalshi_ticker": "KXNCAAFTOTAL-27JAN02ISULSU-54",
       "sport": "cfb",
-      "bet_type": "moneyline",
-      "label": "LSU Tigers to beat Iowa State Cyclones (KXNCAAFGAME-27JAN02ISULSU)",
-      "yes_side": "LSU Tigers",
+      "bet_type": "total",
+      "label": "Over 53.5 (KXNCAAFTOTAL-27JAN02ISULSU)",
+      "yes_side": "Over 53.5",
       "commence_time": "2027-01-03T00:50:00Z",
-      "n_books": 20,
+      "n_books": 1,
       "match_confidence": 1.0,
       "model_coverage": "full",
-      "market_prob": 0.687,
-      "model_prob": 0.925,
-      "kalshi_yes_cents": 69.0,
-      "kalshi_no_cents": 32.0,
-      "model_vs_market_pts": 23.7,
-      "market_vs_kalshi_pts": -0.3,
-      "model_vs_kalshi_yes_pts": 23.5,
-      "model_vs_kalshi_no_pts": -24.5,
-      "signal": 5.0,
+      "market_prob": 0.49,
+      "model_prob": 0.096,
+      "kalshi_yes_cents": 46.0,
+      "kalshi_no_cents": 55.0,
+      "model_vs_market_pts": -39.4,
+      "market_vs_kalshi_pts": 3.0,
+      "model_vs_kalshi_yes_pts": -36.4,
+      "model_vs_kalshi_no_pts": 35.4,
+      "signal": 2.0,
       "picks": [
         [
           "YES",
+          "market",
+          3.0
+        ],
+        [
+          "NO",
           "model",
-          23.5
+          35.4
         ]
       ],
       "flags": [
-        "model outlier (+24 pts vs market -- verify, likely model error)"
+        "model total outlier (-39 pts vs market -- verify, likely model error)"
       ],
-      "sharp_prob": 0.6929,
-      "sharp_vs_retail_pts": 0.6,
-      "line_move": null
+      "sharp_prob": null,
+      "sharp_vs_retail_pts": null,
+      "line_move": "spread -7 \u2192 -3.5 (toward the underdog)"
     }
   ]
 }

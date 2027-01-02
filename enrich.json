@@ -1,17 +1,6 @@
 {
-  "generated_at": "2027-01-02T03:11:15.586181+00:00",
+  "generated_at": "2027-01-02T20:32:54.899085+00:00",
   "games": {
-    "27JAN15NDUTAH": {
-      "networks": [
-        "ABC",
-        "ESPN"
-      ],
-      "venue": "Caesars Superdome",
-      "kickoff_utc": "2027-01-16T00:30Z",
-      "espn_event_id": "401874301",
-      "away_short": "Notre Dame",
-      "home_short": "Utah"
-    },
     "27JAN02MEMLT": {
       "networks": [
         "ESPN"
@@ -21,6 +10,17 @@
       "espn_event_id": "401874433",
       "away_short": "Memphis",
       "home_short": "Louisiana Tech"
+    },
+    "27JAN02ISULSU": {
+      "networks": [
+        "ABC",
+        "ERADM"
+      ],
+      "venue": "Simmons Bank Liberty Stadium",
+      "kickoff_utc": "2027-01-03T00:50Z",
+      "espn_event_id": "401874395",
+      "away_short": "Iowa State",
+      "home_short": "LSU"
     },
     "27JAN02OHIONDSU": {
       "networks": [
@@ -32,26 +32,16 @@
       "away_short": "Ohio",
       "home_short": "North Dakota State"
     },
-    "27JAN02ISULSU": {
+    "27JAN15NDUTAH": {
       "networks": [
         "ABC",
-        "ERADM"
+        "ESPN"
       ],
-      "venue": "Simmons Bank Liberty Stadium",
-      "kickoff_utc": "2027-01-03T00:30Z",
-      "espn_event_id": "401874395",
-      "away_short": "Iowa State",
-      "home_short": "LSU"
-    },
-    "27JAN03DETCHI": {
-      "networks": [
-        "Fox"
-      ],
-      "venue": "Soldier Field",
-      "kickoff_utc": "2027-01-03T21:25Z",
-      "espn_event_id": "401873169",
-      "away_short": "Detroit",
-      "home_short": "Chicago"
+      "venue": "Caesars Superdome",
+      "kickoff_utc": "2027-01-16T00:30Z",
+      "espn_event_id": "401874301",
+      "away_short": "Notre Dame",
+      "home_short": "Utah"
     },
     "27JAN03LVARI": {
       "networks": [
@@ -62,6 +52,16 @@
       "espn_event_id": "401873168",
       "away_short": "Las Vegas",
       "home_short": "Arizona"
+    },
+    "27JAN03DETCHI": {
+      "networks": [
+        "Fox"
+      ],
+      "venue": "Soldier Field",
+      "kickoff_utc": "2027-01-03T21:25Z",
+      "espn_event_id": "401873169",
+      "away_short": "Detroit",
+      "home_short": "Chicago"
     }
   }
 }
